@@ -8457,5 +8457,224 @@
       }
     ],
     "name": "CharacterAsset.VoiceKey"
+  },
+  "83703aad": {
+    "crc": "473c8783",
+    "fields": [
+      {
+        "align": 8,
+        "array": false,
+        "name": "GUID",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserDataRecord.CommonSkillNameMessage"
+  },
+  "61d651c9": {
+    "crc": "adaa9254",
+    "fields": [
+      {
+        "align": 8,
+        "array": false,
+        "name": "GUID",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserDataRecord.CommonSkillDescriptionMessage"
+  },
+  "5c36d09f": {
+    "crc": "4f70a7bc",
+    "fields": [
+      {
+        "align": 8,
+        "array": false,
+        "name": "GUID",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserDataRecord.FGAthleteCommandMessage"
+  },
+  "caa84869": {
+    "crc": "fe74fc4d",
+    "fields": [
+      {
+        "align": 8,
+        "array": false,
+        "name": "GUID",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserDataRecord.FGSportyCommandMessage"
+  },
+  "98629e24": {
+    "crc": "ff2e0a5f",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "id",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ManageId",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "GUID",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserDataRecord.CommonSkillSupplementMessage"
+  },
+  "48fcec71": {
+    "crc": "c66773af",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "id",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ManageId",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "GUID",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserDataRecord.FgSportyManualCommandMessage"
+  },
+  "ca35d254": {
+    "crc": "f0aa07df",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "ManageId",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SkillName",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord.CommonSkillNameMessage",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SkillDescription",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord.CommonSkillDescriptionMessage",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FGAthleteCommand",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord.FGAthleteCommandMessage",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FGSportyCommand",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord.FGSportyCommandMessage",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SkillSupplement",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord.CommonSkillSupplementMessage",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FGSportyManualCommand",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord.FgSportyManualCommandMessage",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WTSportyManualCommand",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord.FgSportyManualCommandMessage",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserDataRecord"
+  },
+  "7987d51f": {
+    "crc": "b57603",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "DataArray",
+        "native": false,
+        "original_type": "app.esports.CommonSkillDataUserDataRecord[]",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "app.esports.CommonSkillDataUserData"
   }
 }

@@ -7,8 +7,15 @@ from pathlib import Path
 from typing import List
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from config import FCHAR_DIR, get_sf6_game_dir
+from config import EXTRACTED_DIR, FCHAR_DIR, get_sf6_game_dir
 from pak_reader import PakArchive
+
+COMMANDLIST_FILES = [
+    "natives/stm/product/message/cmn/001/wordlist/commonskilldatauserdata.user.2",
+    "natives/stm/product/message/cmn/001/wordlist/commonskillnamemessage.msg.21",
+    "natives/stm/product/message/cmn/001/wordlist/fgathletecommandmessage.msg.21",
+    "natives/stm/product/message/cmn/001/wordlist/fighternamemessage.msg.21",
+]
 
 
 def discover_paks(game_dir: Path) -> List[str]:
@@ -46,7 +53,18 @@ def main() -> None:
         print(f"esf{cid}: {len(data):>10,} bytes  ({src})")
         count += 1
 
-    print(f"Total extracted: {count} files -> {FCHAR_DIR}")
+    print(f"Total extracted: {count} .fchar.18 files -> {FCHAR_DIR}")
+
+    cmd_dir = EXTRACTED_DIR / "commandlist"
+    cmd_dir.mkdir(parents=True, exist_ok=True)
+    for vpath in COMMANDLIST_FILES:
+        entry = pak.lookup(vpath)
+        if entry is None:
+            print(f"WARNING: missing {vpath}")
+            continue
+        out_path = cmd_dir / Path(vpath).name
+        out_path.write_bytes(pak.read_entry(entry))
+        print(f"commandlist/{out_path.name}: {out_path.stat().st_size:,} bytes")
 
 
 if __name__ == "__main__":

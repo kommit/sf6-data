@@ -120,7 +120,7 @@
   .main {
     flex: 1;
     display: grid;
-    grid-template-columns: 260px 1fr 300px;
+    grid-template-columns: 300px 1fr 300px;
     min-height: 0;
   }
 
@@ -146,14 +146,13 @@
     padding: 6px;
   }
   .move-item {
-    padding: 7px 10px;
+    padding: 6px 9px;
     border-radius: 6px;
     cursor: pointer;
     display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 6px;
-    margin-bottom: 2px;
+    flex-direction: column;
+    gap: 3px;
+    margin-bottom: 3px;
     border: 1px solid transparent;
     font-size: 13px;
   }
@@ -162,17 +161,39 @@
     background: rgba(56, 189, 248, 0.14);
     border-color: rgba(56, 189, 248, 0.5);
   }
+  .move-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+  }
   .move-name {
     font-weight: 600;
     white-space: nowrap;
     overflow: hidden;
     text-overflow: ellipsis;
+    color: #fff;
   }
-  .move-id {
+  .move-sub {
+    display: flex;
+    align-items: center;
+    gap: 6px;
     font-family: monospace;
     font-size: 11px;
     color: var(--muted);
-    margin-right: 6px;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .move-cmd {
+    color: #fbbf24;
+    background: rgba(251, 191, 36, 0.12);
+    padding: 0 5px;
+    border-radius: 3px;
+    font-weight: 600;
+  }
+  .move-id {
+    color: var(--muted);
   }
   .move-badges {
     display: flex;
@@ -227,7 +248,7 @@
     position: absolute;
     top: 12px;
     left: 12px;
-    right: 96px;
+    right: 196px;
     display: flex;
     flex-wrap: wrap;
     gap: 6px;
@@ -414,6 +435,66 @@
   }
   .box-row .top { display: flex; justify-content: space-between; font-weight: 700; }
   .box-row .coords { color: var(--muted); }
+
+  /* Raw JSON Modal */
+  .modal-backdrop {
+    position: fixed;
+    inset: 0;
+    background: rgba(5, 8, 13, 0.76);
+    backdrop-filter: blur(4px);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    z-index: 100;
+    padding: 24px;
+  }
+  .modal-backdrop.open { display: flex; }
+  .modal {
+    background: var(--panel);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    width: min(880px, 94vw);
+    max-height: 84vh;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.65);
+    overflow: hidden;
+  }
+  .modal-header {
+    padding: 12px 16px;
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: var(--panel-2);
+  }
+  .modal-title {
+    font-weight: 700;
+    font-size: 14px;
+    color: #fff;
+    margin-right: auto;
+  }
+  .modal-body {
+    flex: 1;
+    overflow: auto;
+    padding: 14px 16px;
+    background: #090d14;
+    user-select: text;
+  }
+  .json-pre {
+    font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+    font-size: 12.5px;
+    line-height: 1.55;
+    white-space: pre;
+    margin: 0;
+    color: var(--text);
+  }
+  .j-key  { color: #7dd3fc; }
+  .j-str  { color: #86efac; }
+  .j-num  { color: #fbbf24; }
+  .j-bool { color: #f472b6; font-weight: 600; }
+  .j-null { color: #94a3b8; font-style: italic; }
 </style>
 </head>
 <body>
@@ -424,7 +505,7 @@
     <span>Hitbox Player</span>
   </div>
   <select id="charSelect"></select>
-  <input type="text" id="moveSearch" placeholder="搜索招式名 / ActionID..." />
+  <input type="text" id="moveSearch" placeholder="搜索招式名 / 指令 / ID..." />
   <div class="pill-group">
     <button class="pill-btn active" data-filter="attacks">攻击招式</button>
     <button class="pill-btn" data-filter="all">全部动作</button>
@@ -450,6 +531,7 @@
       <canvas id="stage"></canvas>
       <div class="layer-bar" id="layerBar"></div>
       <div class="canvas-actions">
+        <button class="btn" id="btnRawJson" title="查看当前动作 Raw JSON">{ } Raw JSON</button>
         <button class="btn" id="btnResetView">重置视角</button>
       </div>
       <div id="tooltip"></div>
@@ -512,6 +594,26 @@
   </aside>
 </div>
 
+<!-- Raw JSON Modal -->
+<div class="modal-backdrop" id="jsonModal">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="jsonModalTitle">
+    <div class="modal-header">
+      <div class="modal-title" id="jsonModalTitle">Raw JSON</div>
+      <div class="pill-group" id="jsonTabs">
+        <button class="pill-btn active" data-jtab="all">全部</button>
+        <button class="pill-btn" data-jtab="framedata">帧数</button>
+        <button class="pill-btn" data-jtab="hitboxes">判定框</button>
+        <button class="pill-btn" data-jtab="displacement">位移</button>
+      </div>
+      <button class="btn" id="btnCopyJson">复制</button>
+      <button class="btn" id="btnCloseJson">✕</button>
+    </div>
+    <div class="modal-body">
+      <pre class="json-pre" id="jsonContent"></pre>
+    </div>
+  </div>
+</div>
+
 <script>
 const LAYERS = [
   { key: "Strike",     label: "打击框 (Hitbox)",   color: "#ff3b5c", on: true },
@@ -529,6 +631,7 @@ const state = {
   charData: null,
   frameDataMap: new Map(),
   dispMap: new Map(),
+  cmdMap: new Map(),
   filter: "attacks",
   search: "",
   action: null,
@@ -562,6 +665,13 @@ const els = {
   btnPrev: document.getElementById("btnPrev"),
   btnNext: document.getElementById("btnNext"),
   btnResetView: document.getElementById("btnResetView"),
+  btnRawJson: document.getElementById("btnRawJson"),
+  jsonModal: document.getElementById("jsonModal"),
+  jsonModalTitle: document.getElementById("jsonModalTitle"),
+  jsonTabs: document.getElementById("jsonTabs"),
+  jsonContent: document.getElementById("jsonContent"),
+  btnCopyJson: document.getElementById("btnCopyJson"),
+  btnCloseJson: document.getElementById("btnCloseJson"),
   frameReadout: document.getElementById("frameReadout"),
   speedSelect: document.getElementById("speedSelect"),
   chkLoop: document.getElementById("chkLoop"),
@@ -604,7 +714,12 @@ async function init() {
   const res = await fetch("manifest.json");
   state.manifest = await res.json();
   els.charSelect.innerHTML = state.manifest
-    .map((c, i) => `<option value="${i}">${c.name} (${c.id})</option>`)
+    .map((c, i) => {
+      const label = c.zh_name && c.zh_name !== c.en_name
+        ? `${c.zh_name} · ${c.en_name} (${c.id})`
+        : `${c.en_name || c.name} (${c.id})`;
+      return `<option value="${i}">${label}</option>`;
+    })
     .join("");
   await loadCharacter(0);
   requestAnimationFrame(loop);
@@ -613,9 +728,12 @@ async function init() {
 async function loadCharacter(index) {
   const entry = state.manifest[index];
   els.charIdLabel.textContent = entry.id;
-  const fetches = [fetch(entry.hitbox_url), fetch(entry.framedata_url)];
-  if (entry.displacement_url) fetches.push(fetch(entry.displacement_url));
-  const [hbRes, fdRes, dispRes] = await Promise.all(fetches);
+  const [hbRes, fdRes, dispRes, cmdRes] = await Promise.all([
+    fetch(entry.hitbox_url),
+    fetch(entry.framedata_url),
+    entry.displacement_url ? fetch(entry.displacement_url) : Promise.resolve(null),
+    entry.commands_url ? fetch(entry.commands_url) : Promise.resolve(null),
+  ]);
   state.charData = await hbRes.json();
   const fdJson = await fdRes.json();
   state.frameDataMap = new Map(fdJson.moves.map(m => [m.action_id, m]));
@@ -625,10 +743,24 @@ async function loadCharacter(index) {
   } else {
     state.dispMap = new Map();
   }
+  if (cmdRes && cmdRes.ok) {
+    const cmdJson = await cmdRes.json();
+    state.cmdMap = new Map(cmdJson.actions.map(a => [a.action_id, a]));
+  } else {
+    state.cmdMap = new Map();
+  }
   renderMoveList();
   // Select first attack move (e.g. 5LP)
   const firstAtk = state.charData.actions.find(a => state.frameDataMap.has(a.action_id)) || state.charData.actions[0];
   if (firstAtk) selectAction(firstAtk);
+}
+
+function getMoveMeta(a) {
+  const cmd = state.cmdMap.get(a.action_id);
+  const displayName = (cmd && cmd.zh_name) ? cmd.zh_name : a.name;
+  const input = (cmd && cmd.input) ? cmd.input : "";
+  const enName = (cmd && cmd.en_name && cmd.en_name !== input) ? cmd.en_name : (a.name !== displayName && !a.name.startsWith("ACT_") ? a.name : "");
+  return { displayName, input, enName, cmd };
 }
 
 function getFilteredActions() {
@@ -637,7 +769,14 @@ function getFilteredActions() {
   return state.charData.actions.filter(a => {
     if (state.filter === "attacks" && !state.frameDataMap.has(a.action_id)) return false;
     if (q) {
-      return a.name.toLowerCase().includes(q) || String(a.action_id).includes(q);
+      const m = getMoveMeta(a);
+      return (
+        m.displayName.toLowerCase().includes(q) ||
+        m.input.toLowerCase().includes(q) ||
+        m.enName.toLowerCase().includes(q) ||
+        a.name.toLowerCase().includes(q) ||
+        String(a.action_id).includes(q)
+      );
     }
     return true;
   });
@@ -649,6 +788,7 @@ function renderMoveList() {
   els.moveList.innerHTML = "";
   for (const a of list) {
     const fd = state.frameDataMap.get(a.action_id);
+    const m = getMoveMeta(a);
     const div = document.createElement("div");
     div.className = "move-item" + (state.action && state.action.action_id === a.action_id ? " active" : "");
     div.dataset.aid = a.action_id;
@@ -660,9 +800,18 @@ function renderMoveList() {
     } else if (a.total_frames) {
       badges += `<span class="badge">${a.total_frames}f</span>`;
     }
+    const cmdHtml = m.input ? `<span class="move-cmd">${m.input}</span>` : "";
+    const enHtml = m.enName ? `<span>${m.enName}</span>` : "";
     div.innerHTML = `
-      <div class="move-name"><span class="move-id">${a.action_id}</span>${a.name}</div>
-      <div class="move-badges">${badges}</div>
+      <div class="move-top">
+        <div class="move-name" title="${m.displayName}">${m.displayName}</div>
+        <div class="move-badges">${badges}</div>
+      </div>
+      <div class="move-sub">
+        ${cmdHtml}
+        <span class="move-id">#${a.action_id}</span>
+        ${enHtml}
+      </div>
     `;
     div.onclick = () => selectAction(a);
     els.moveList.appendChild(div);
@@ -698,7 +847,8 @@ function selectAction(action) {
 function renderFrameDataCard() {
   const a = state.action;
   const fd = state.frameDataMap.get(a.action_id);
-  els.fdTitle.textContent = `${a.name} (#${a.action_id})`;
+  const m = getMoveMeta(a);
+  els.fdTitle.textContent = m.input ? `${m.displayName} · ${m.input} (#${a.action_id})` : `${m.displayName} (#${a.action_id})`;
   els.fdGuard.textContent = fd ? fd.guard : "";
   if (!fd) {
     els.fdGrid.innerHTML = `
@@ -1122,12 +1272,112 @@ window.onmousemove = (e) => {
 
 // Keyboard shortcuts
 window.onkeydown = (e) => {
+  if (e.key === "Escape" && els.jsonModal.classList.contains("open")) {
+    closeJsonModal();
+    return;
+  }
+  if (els.jsonModal.classList.contains("open")) return;
   if (document.activeElement === els.moveSearch) return;
   if (e.code === "Space") { e.preventDefault(); els.btnPlay.click(); }
   else if (e.code === "ArrowLeft" || e.key === ",") { e.preventDefault(); els.btnPrev.click(); }
   else if (e.code === "ArrowRight" || e.key === ".") { e.preventDefault(); els.btnNext.click(); }
 };
 window.onresize = () => render();
+
+// Raw JSON modal & syntax highlighter
+let currentJsonTab = "all";
+let currentRawJsonText = "";
+
+function highlightJson(jsonStr) {
+  const escaped = jsonStr
+    .replace(/&/g, "&amp;")
+    .replace(/</g, "&lt;")
+    .replace(/>/g, "&gt;");
+  return escaped.replace(
+    /("(\\u[a-zA-Z0-9]{4}|\\[^u]|[^\\"])*"(\s*:)?|\b(true|false|null)\b|-?\d+(?:\.\d*)?(?:[eE][+\-]?\d+)?)/g,
+    (match) => {
+      if (match.startsWith('"')) {
+        if (match.endsWith(':')) {
+          return `<span class="j-key">${match.slice(0, -1)}</span>:`;
+        }
+        return `<span class="j-str">${match}</span>`;
+      }
+      if (match === "true" || match === "false") {
+        return `<span class="j-bool">${match}</span>`;
+      }
+      if (match === "null") {
+        return `<span class="j-null">${match}</span>`;
+      }
+      return `<span class="j-num">${match}</span>`;
+    }
+  );
+}
+
+function getActionJsonPayload(tab) {
+  const a = state.action;
+  if (!a) return null;
+  const fd = state.frameDataMap.get(a.action_id) || null;
+  const disp = state.dispMap.get(a.action_id) || null;
+  const cmd = state.cmdMap.get(a.action_id) || null;
+  if (tab === "framedata") return fd;
+  if (tab === "hitboxes") return a;
+  if (tab === "displacement") return disp;
+  return {
+    character: state.charData ? { id: state.charData.id, name: state.charData.name } : null,
+    action_id: a.action_id,
+    name: a.name,
+    command: cmd,
+    frame_data: fd,
+    hitboxes: a,
+    displacement: disp,
+  };
+}
+
+function renderJsonModal() {
+  if (!state.action) return;
+  const m = getMoveMeta(state.action);
+  els.jsonModalTitle.textContent = m.input
+    ? `${m.displayName} · ${m.input} (#${state.action.action_id}) — Raw JSON`
+    : `${m.displayName} (#${state.action.action_id}) — Raw JSON`;
+  const payload = getActionJsonPayload(currentJsonTab);
+  currentRawJsonText = JSON.stringify(payload, null, 2);
+  els.jsonContent.innerHTML = highlightJson(currentRawJsonText);
+  els.jsonContent.parentElement.scrollTop = 0;
+}
+
+function openJsonModal() {
+  if (!state.action) return;
+  renderJsonModal();
+  els.jsonModal.classList.add("open");
+}
+
+function closeJsonModal() {
+  els.jsonModal.classList.remove("open");
+}
+
+els.btnRawJson.onclick = openJsonModal;
+els.btnCloseJson.onclick = closeJsonModal;
+els.jsonModal.onclick = (e) => {
+  if (e.target === els.jsonModal) closeJsonModal();
+};
+els.jsonTabs.querySelectorAll(".pill-btn").forEach((btn) => {
+  btn.onclick = () => {
+    els.jsonTabs.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    currentJsonTab = btn.dataset.jtab;
+    renderJsonModal();
+  };
+});
+els.btnCopyJson.onclick = async () => {
+  try {
+    await navigator.clipboard.writeText(currentRawJsonText);
+    els.btnCopyJson.textContent = "已复制 ✓";
+    setTimeout(() => { els.btnCopyJson.textContent = "复制"; }, 1200);
+  } catch {
+    els.btnCopyJson.textContent = "复制失败";
+    setTimeout(() => { els.btnCopyJson.textContent = "复制"; }, 1200);
+  }
+};
 
 init();
 </script>
