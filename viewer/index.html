@@ -1,0 +1,1135 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>SF6 Hitbox & Frame Data Viewer</title>
+<style>
+  :root {
+    --bg: #0b0e14;
+    --panel: #121722;
+    --panel-2: #181f2e;
+    --border: #252f44;
+    --text: #e6edf7;
+    --muted: #8b9bb4;
+    --accent: #38bdf8;
+    --strike: #ff3b5c;
+    --throw: #d946ef;
+    --proj: #f97316;
+    --hurt: #22d3ee;
+    --hurt-throw: #a3e635;
+    --push: #facc15;
+    --prox: #94a3b8;
+    --other: #818cf8;
+    --startup: #10b981;
+    --recovery: #3b82f6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Noto Sans SC", monospace, sans-serif;
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    overflow: hidden;
+    user-select: none;
+  }
+
+  /* Header */
+  header {
+    height: 52px;
+    background: var(--panel);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    align-items: center;
+    padding: 0 16px;
+    gap: 12px;
+    flex-shrink: 0;
+  }
+  .brand {
+    font-weight: 800;
+    font-size: 15px;
+    letter-spacing: 0.5px;
+    color: #fff;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-right: 8px;
+  }
+  .brand span.tag {
+    font-size: 11px;
+    background: linear-gradient(135deg, #ff3b5c, #f97316);
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-weight: 700;
+  }
+  select, input[type="text"] {
+    background: var(--panel-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 6px 10px;
+    font-size: 13px;
+    outline: none;
+  }
+  select:focus, input[type="text"]:focus { border-color: var(--accent); }
+  #charSelect { min-width: 170px; font-weight: 600; }
+  #moveSearch { width: 200px; }
+
+  .pill-group {
+    display: flex;
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    overflow: hidden;
+  }
+  .pill-btn {
+    background: transparent;
+    color: var(--muted);
+    border: none;
+    padding: 6px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .pill-btn.active {
+    background: var(--accent);
+    color: #08101c;
+  }
+
+  .header-right {
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    font-size: 12px;
+    color: var(--muted);
+  }
+  .kbd {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 4px;
+    padding: 1px 5px;
+    font-family: monospace;
+    font-size: 11px;
+    color: var(--text);
+  }
+
+  /* Main 3-column layout */
+  .main {
+    flex: 1;
+    display: grid;
+    grid-template-columns: 260px 1fr 300px;
+    min-height: 0;
+  }
+
+  /* Left sidebar: Move list */
+  .sidebar-left {
+    background: var(--panel);
+    border-right: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+  }
+  .sidebar-header {
+    padding: 10px 12px;
+    font-size: 12px;
+    color: var(--muted);
+    border-bottom: 1px solid var(--border);
+    display: flex;
+    justify-content: space-between;
+  }
+  .move-list {
+    flex: 1;
+    overflow-y: auto;
+    padding: 6px;
+  }
+  .move-item {
+    padding: 7px 10px;
+    border-radius: 6px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    margin-bottom: 2px;
+    border: 1px solid transparent;
+    font-size: 13px;
+  }
+  .move-item:hover { background: var(--panel-2); }
+  .move-item.active {
+    background: rgba(56, 189, 248, 0.14);
+    border-color: rgba(56, 189, 248, 0.5);
+  }
+  .move-name {
+    font-weight: 600;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+  .move-id {
+    font-family: monospace;
+    font-size: 11px;
+    color: var(--muted);
+    margin-right: 6px;
+  }
+  .move-badges {
+    display: flex;
+    gap: 4px;
+    flex-shrink: 0;
+    font-family: monospace;
+    font-size: 11px;
+  }
+  .badge {
+    padding: 1px 5px;
+    border-radius: 4px;
+    background: var(--panel-2);
+    color: var(--muted);
+  }
+  .badge.st { color: #34d399; }
+  .badge.atk { color: #ff6b81; }
+  .badge.mv { color: #38bdf8; }
+  .disp-canvas {
+    width: 100%;
+    height: 64px;
+    display: block;
+    background: rgba(11, 14, 20, 0.55);
+    border-radius: 6px;
+    margin-top: 6px;
+  }
+
+  /* Center stage */
+  .stage-wrap {
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    min-width: 0;
+    overflow: hidden;
+    position: relative;
+    background: #080b10;
+  }
+  .canvas-container {
+    flex: 1;
+    position: relative;
+    overflow: hidden;
+    cursor: grab;
+  }
+  .canvas-container:active { cursor: grabbing; }
+  canvas {
+    width: 100%;
+    height: 100%;
+    display: block;
+  }
+
+  /* Overlay layer toggles */
+  .layer-bar {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    right: 96px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+    z-index: 5;
+  }
+  .layer-chip {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: rgba(18, 23, 34, 0.88);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 4px 8px;
+    font-size: 11px;
+    cursor: pointer;
+    color: var(--text);
+    backdrop-filter: blur(4px);
+  }
+  .layer-chip.off { opacity: 0.42; text-decoration: line-through; }
+  .dot { width: 8px; height: 8px; border-radius: 2px; display: inline-block; }
+
+  .canvas-actions {
+    position: absolute;
+    top: 12px;
+    right: 12px;
+    display: flex;
+    gap: 6px;
+    z-index: 5;
+  }
+  .btn {
+    background: var(--panel-2);
+    color: var(--text);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 5px 10px;
+    font-size: 12px;
+    cursor: pointer;
+    font-weight: 600;
+  }
+  .btn:hover { border-color: var(--accent); }
+  .btn.primary { background: var(--accent); color: #08101c; border-color: var(--accent); }
+
+  /* Hover tooltip */
+  #tooltip {
+    position: absolute;
+    pointer-events: none;
+    background: rgba(11, 14, 20, 0.94);
+    border: 1px solid var(--border);
+    border-radius: 6px;
+    padding: 8px 10px;
+    font-size: 12px;
+    font-family: monospace;
+    line-height: 1.45;
+    z-index: 10;
+    display: none;
+    box-shadow: 0 8px 24px rgba(0,0,0,0.5);
+  }
+
+  /* Bottom playback & frame meter */
+  .timeline-panel {
+    background: var(--panel);
+    border-top: 1px solid var(--border);
+    padding: 10px 14px 12px;
+    flex-shrink: 0;
+    min-width: 0;
+    overflow: hidden;
+  }
+  .transport {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 10px;
+    flex-wrap: wrap;
+  }
+  .frame-readout {
+    font-family: monospace;
+    font-size: 15px;
+    font-weight: 700;
+    min-width: 115px;
+    color: #fff;
+  }
+  .frame-readout span { color: var(--muted); font-weight: 400; }
+
+  .frame-meter-wrap {
+    overflow-x: auto;
+    padding-bottom: 4px;
+  }
+  .frame-meter {
+    display: flex;
+    gap: 2px;
+    min-height: 30px;
+    align-items: stretch;
+  }
+  .fcell {
+    flex: 1 0 14px;
+    max-width: 26px;
+    height: 28px;
+    border-radius: 3px;
+    background: #1d2638;
+    cursor: pointer;
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 9px;
+    font-family: monospace;
+    color: rgba(255,255,255,0.65);
+    border: 1px solid transparent;
+  }
+  .fcell.startup { background: rgba(16, 185, 129, 0.35); }
+  .fcell.active-hit { background: rgba(255, 59, 92, 0.85); color: #fff; font-weight: 700; }
+  .fcell.recovery { background: rgba(59, 130, 246, 0.35); }
+  .fcell.invuln::after {
+    content: "";
+    position: absolute;
+    top: 1px;
+    left: 2px;
+    right: 2px;
+    height: 3px;
+    background: #fde047;
+    border-radius: 2px;
+  }
+  .fcell.current {
+    border-color: #fff;
+    box-shadow: 0 0 0 1px #fff;
+    transform: translateY(-1px);
+  }
+
+  /* Right sidebar: Inspector */
+  .sidebar-right {
+    background: var(--panel);
+    border-left: 1px solid var(--border);
+    display: flex;
+    flex-direction: column;
+    min-height: 0;
+    overflow-y: auto;
+    padding: 12px;
+    gap: 12px;
+  }
+  .card {
+    background: var(--panel-2);
+    border: 1px solid var(--border);
+    border-radius: 8px;
+    padding: 10px 12px;
+  }
+  .card-title {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--muted);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    margin-bottom: 8px;
+    display: flex;
+    justify-content: space-between;
+  }
+  .stat-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 6px;
+  }
+  .stat {
+    background: rgba(11, 14, 20, 0.55);
+    border-radius: 6px;
+    padding: 6px 8px;
+  }
+  .stat-label { font-size: 10px; color: var(--muted); }
+  .stat-val { font-family: monospace; font-size: 14px; font-weight: 700; margin-top: 2px; }
+  .pos { color: #34d399; }
+  .neg { color: #fb7185; }
+
+  .box-list {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+    font-family: monospace;
+    font-size: 11px;
+  }
+  .box-row {
+    background: rgba(11, 14, 20, 0.55);
+    border-left: 3px solid var(--muted);
+    border-radius: 4px;
+    padding: 5px 8px;
+    line-height: 1.4;
+  }
+  .box-row .top { display: flex; justify-content: space-between; font-weight: 700; }
+  .box-row .coords { color: var(--muted); }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand">
+    <span class="tag">SF6</span>
+    <span>Hitbox Player</span>
+  </div>
+  <select id="charSelect"></select>
+  <input type="text" id="moveSearch" placeholder="搜索招式名 / ActionID..." />
+  <div class="pill-group">
+    <button class="pill-btn active" data-filter="attacks">攻击招式</button>
+    <button class="pill-btn" data-filter="all">全部动作</button>
+  </div>
+  <div class="header-right">
+    <span><span class="kbd">Space</span> 播放/暂停</span>
+    <span><span class="kbd">←</span><span class="kbd">→</span> 逐帧</span>
+    <span>滚轮缩放 / 拖拽平移</span>
+  </div>
+</header>
+
+<div class="main">
+  <aside class="sidebar-left">
+    <div class="sidebar-header">
+      <span id="moveCountLabel">动作列表</span>
+      <span id="charIdLabel"></span>
+    </div>
+    <div class="move-list" id="moveList"></div>
+  </aside>
+
+  <section class="stage-wrap">
+    <div class="canvas-container" id="canvasContainer">
+      <canvas id="stage"></canvas>
+      <div class="layer-bar" id="layerBar"></div>
+      <div class="canvas-actions">
+        <button class="btn" id="btnResetView">重置视角</button>
+      </div>
+      <div id="tooltip"></div>
+    </div>
+
+    <div class="timeline-panel">
+      <div class="transport">
+        <button class="btn primary" id="btnPlay">▶ 播放</button>
+        <button class="btn" id="btnPrev">◀ 上一帧</button>
+        <button class="btn" id="btnNext">下一帧 ▶</button>
+        <div class="frame-readout" id="frameReadout">F 1 <span>/ 1</span></div>
+        <select id="speedSelect" title="播放倍速">
+          <option value="1">1.0x (60fps)</option>
+          <option value="0.5">0.5x (30fps)</option>
+          <option value="0.25" selected>0.25x (15fps)</option>
+          <option value="0.1">0.1x (6fps)</option>
+        </select>
+        <label style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:4px; cursor:pointer;">
+          <input type="checkbox" id="chkLoop" checked /> 循环
+        </label>
+        <label style="font-size:12px; color:#38bdf8; font-weight:600; display:flex; align-items:center; gap:4px; cursor:pointer;" title="将 PlaceKey 位移曲线叠加到判定框坐标上">
+          <input type="checkbox" id="chkApplyDisp" checked /> 叠加移动
+        </label>
+        <span id="dispReadout" style="font-family:monospace; font-size:12px; color:#38bdf8;"></span>
+        <div style="margin-left:auto; display:flex; gap:10px; font-size:11px; color:var(--muted);">
+          <span><span class="dot" style="background:var(--startup)"></span> 发生</span>
+          <span><span class="dot" style="background:var(--strike)"></span> 持续</span>
+          <span><span class="dot" style="background:var(--recovery)"></span> 收招</span>
+          <span><span class="dot" style="background:#fde047"></span> 无敌标记</span>
+        </div>
+      </div>
+      <div class="frame-meter-wrap">
+        <div class="frame-meter" id="frameMeter"></div>
+      </div>
+    </div>
+  </section>
+
+  <aside class="sidebar-right">
+    <div class="card">
+      <div class="card-title">
+        <span id="fdTitle">帧数数据</span>
+        <span id="fdGuard"></span>
+      </div>
+      <div class="stat-grid" id="fdGrid"></div>
+    </div>
+    <div class="card" id="dispCard" style="display:none;">
+      <div class="card-title">
+        <span>位移曲线 (PlaceKey)</span>
+        <span id="dispSummary"></span>
+      </div>
+      <canvas id="dispCanvas" class="disp-canvas"></canvas>
+    </div>
+    <div class="card">
+      <div class="card-title">
+        <span>当前帧判定框</span>
+        <span id="boxCountBadge">0</span>
+      </div>
+      <div class="box-list" id="activeBoxList"></div>
+    </div>
+  </aside>
+</div>
+
+<script>
+const LAYERS = [
+  { key: "Strike",     label: "打击框 (Hitbox)",   color: "#ff3b5c", on: true },
+  { key: "Throw",      label: "投技框 (Throw)",    color: "#d946ef", on: true },
+  { key: "Projectile", label: "飞行道具",           color: "#f97316", on: true },
+  { key: "Hurtbox",    label: "受击框 (Hurtbox)",  color: "#22d3ee", on: true },
+  { key: "ThrowHurt",  label: "被投框",             color: "#a3e635", on: true },
+  { key: "Pushbox",    label: "推挤框 (Pushbox)",  color: "#facc15", on: true },
+  { key: "OtherBox",   label: "特殊框",             color: "#818cf8", on: true },
+  { key: "ProxGuard",  label: "近身防框",           color: "#94a3b8", on: false },
+];
+
+const state = {
+  manifest: [],
+  charData: null,
+  frameDataMap: new Map(),
+  dispMap: new Map(),
+  filter: "attacks",
+  search: "",
+  action: null,
+  frame: 1,
+  maxFrame: 1,
+  playing: false,
+  speed: 0.25,
+  loop: true,
+  applyDisp: true,
+  lastTs: 0,
+  accum: 0,
+  // Camera in world coordinates (world unit -> pixels)
+  cam: { x: 40, y: 95, scale: 2.1 },
+  dragging: false,
+  dragStart: { x: 0, y: 0, camX: 0, camY: 0 },
+  renderedBoxes: [],
+  hoveredBox: null,
+};
+
+const els = {
+  charSelect: document.getElementById("charSelect"),
+  moveSearch: document.getElementById("moveSearch"),
+  moveList: document.getElementById("moveList"),
+  moveCountLabel: document.getElementById("moveCountLabel"),
+  charIdLabel: document.getElementById("charIdLabel"),
+  canvas: document.getElementById("stage"),
+  canvasContainer: document.getElementById("canvasContainer"),
+  layerBar: document.getElementById("layerBar"),
+  tooltip: document.getElementById("tooltip"),
+  btnPlay: document.getElementById("btnPlay"),
+  btnPrev: document.getElementById("btnPrev"),
+  btnNext: document.getElementById("btnNext"),
+  btnResetView: document.getElementById("btnResetView"),
+  frameReadout: document.getElementById("frameReadout"),
+  speedSelect: document.getElementById("speedSelect"),
+  chkLoop: document.getElementById("chkLoop"),
+  chkApplyDisp: document.getElementById("chkApplyDisp"),
+  dispReadout: document.getElementById("dispReadout"),
+  dispCard: document.getElementById("dispCard"),
+  dispSummary: document.getElementById("dispSummary"),
+  dispCanvas: document.getElementById("dispCanvas"),
+  frameMeter: document.getElementById("frameMeter"),
+  fdTitle: document.getElementById("fdTitle"),
+  fdGuard: document.getElementById("fdGuard"),
+  fdGrid: document.getElementById("fdGrid"),
+  boxCountBadge: document.getElementById("boxCountBadge"),
+  activeBoxList: document.getElementById("activeBoxList"),
+};
+const ctx = els.canvas.getContext("2d");
+
+function isLayerOn(key) {
+  const l = LAYERS.find(x => x.key === key);
+  return l ? l.on : true;
+}
+
+function buildLayerBar() {
+  els.layerBar.innerHTML = "";
+  for (const l of LAYERS) {
+    const chip = document.createElement("div");
+    chip.className = "layer-chip" + (l.on ? "" : " off");
+    chip.innerHTML = `<span class="dot" style="background:${l.color}"></span>${l.label}`;
+    chip.onclick = () => {
+      l.on = !l.on;
+      chip.className = "layer-chip" + (l.on ? "" : " off");
+      render();
+    };
+    els.layerBar.appendChild(chip);
+  }
+}
+
+async function init() {
+  buildLayerBar();
+  const res = await fetch("manifest.json");
+  state.manifest = await res.json();
+  els.charSelect.innerHTML = state.manifest
+    .map((c, i) => `<option value="${i}">${c.name} (${c.id})</option>`)
+    .join("");
+  await loadCharacter(0);
+  requestAnimationFrame(loop);
+}
+
+async function loadCharacter(index) {
+  const entry = state.manifest[index];
+  els.charIdLabel.textContent = entry.id;
+  const fetches = [fetch(entry.hitbox_url), fetch(entry.framedata_url)];
+  if (entry.displacement_url) fetches.push(fetch(entry.displacement_url));
+  const [hbRes, fdRes, dispRes] = await Promise.all(fetches);
+  state.charData = await hbRes.json();
+  const fdJson = await fdRes.json();
+  state.frameDataMap = new Map(fdJson.moves.map(m => [m.action_id, m]));
+  if (dispRes && dispRes.ok) {
+    const dispJson = await dispRes.json();
+    state.dispMap = new Map(dispJson.actions.map(a => [a.action_id, a]));
+  } else {
+    state.dispMap = new Map();
+  }
+  renderMoveList();
+  // Select first attack move (e.g. 5LP)
+  const firstAtk = state.charData.actions.find(a => state.frameDataMap.has(a.action_id)) || state.charData.actions[0];
+  if (firstAtk) selectAction(firstAtk);
+}
+
+function getFilteredActions() {
+  if (!state.charData) return [];
+  const q = state.search.trim().toLowerCase();
+  return state.charData.actions.filter(a => {
+    if (state.filter === "attacks" && !state.frameDataMap.has(a.action_id)) return false;
+    if (q) {
+      return a.name.toLowerCase().includes(q) || String(a.action_id).includes(q);
+    }
+    return true;
+  });
+}
+
+function renderMoveList() {
+  const list = getFilteredActions();
+  els.moveCountLabel.textContent = `动作列表 (${list.length})`;
+  els.moveList.innerHTML = "";
+  for (const a of list) {
+    const fd = state.frameDataMap.get(a.action_id);
+    const div = document.createElement("div");
+    div.className = "move-item" + (state.action && state.action.action_id === a.action_id ? " active" : "");
+    div.dataset.aid = a.action_id;
+    let badges = "";
+    if (state.dispMap.has(a.action_id)) badges += `<span class="badge mv" title="含位移曲线">↦</span>`;
+    if (fd) {
+      badges += `<span class="badge st">${fd.startup}f</span>`;
+      if (fd.on_block) badges += `<span class="badge">${fd.on_block}</span>`;
+    } else if (a.total_frames) {
+      badges += `<span class="badge">${a.total_frames}f</span>`;
+    }
+    div.innerHTML = `
+      <div class="move-name"><span class="move-id">${a.action_id}</span>${a.name}</div>
+      <div class="move-badges">${badges}</div>
+    `;
+    div.onclick = () => selectAction(a);
+    els.moveList.appendChild(div);
+  }
+}
+
+function computeMaxFrame(action) {
+  let mx = action.total_frames || 1;
+  for (const h of action.hitboxes) mx = Math.max(mx, h.end_frame);
+  for (const h of action.hurtboxes) mx = Math.max(mx, h.end_frame);
+  for (const p of action.pushboxes) mx = Math.max(mx, p.end_frame);
+  return Math.max(1, Math.min(mx, 240));
+}
+
+function selectAction(action) {
+  state.action = action;
+  state.maxFrame = computeMaxFrame(action);
+  const fd = state.frameDataMap.get(action.action_id);
+  // Start on first active frame for attacks so user immediately sees hitboxes!
+  state.frame = fd ? Math.min(fd.startup, state.maxFrame) : 1;
+  state.playing = false;
+  els.btnPlay.textContent = "▶ 播放";
+
+  // Highlight in move list
+  for (const el of els.moveList.children) {
+    el.classList.toggle("active", Number(el.dataset.aid) === action.action_id);
+  }
+  renderFrameDataCard();
+  buildFrameMeter();
+  render();
+}
+
+function renderFrameDataCard() {
+  const a = state.action;
+  const fd = state.frameDataMap.get(a.action_id);
+  els.fdTitle.textContent = `${a.name} (#${a.action_id})`;
+  els.fdGuard.textContent = fd ? fd.guard : "";
+  if (!fd) {
+    els.fdGrid.innerHTML = `
+      <div class="stat"><div class="stat-label">动作总帧</div><div class="stat-val">${a.total_frames ?? "-"}f</div></div>
+      <div class="stat"><div class="stat-label">类型</div><div class="stat-val">非攻击动作</div></div>
+    `;
+    return;
+  }
+  const ohCls = fd.on_hit?.startsWith("+") ? "pos" : (fd.on_hit?.startsWith("-") ? "neg" : "");
+  const obCls = fd.on_block?.startsWith("+") ? "pos" : (fd.on_block?.startsWith("-") ? "neg" : "");
+  els.fdGrid.innerHTML = `
+    <div class="stat"><div class="stat-label">发生 (Startup)</div><div class="stat-val">${fd.startup}f</div></div>
+    <div class="stat"><div class="stat-label">持续 (Active)</div><div class="stat-val">${fd.active_span} (${fd.active_frames}f)</div></div>
+    <div class="stat"><div class="stat-label">收招 / 总帧</div><div class="stat-val">${fd.recovery ?? "-"} / ${fd.total_frames ?? "-"}f</div></div>
+    <div class="stat"><div class="stat-label">伤害 (Damage)</div><div class="stat-val">${fd.damage ?? "-"}</div></div>
+    <div class="stat"><div class="stat-label">命中 (On Hit)</div><div class="stat-val ${ohCls}">${fd.on_hit || "-"}</div></div>
+    <div class="stat"><div class="stat-label">被防 (On Block)</div><div class="stat-val ${obCls}">${fd.on_block || "-"}</div></div>
+    <div class="stat"><div class="stat-label">卡肉 / 起始修正</div><div class="stat-val">${fd.hitstop ?? "-"}f / ${fd.start_scaling > 0 ? fd.start_scaling + "%" : "无"}</div></div>
+    <div class="stat"><div class="stat-label">斗气 / SA 增减</div><div class="stat-val">${fd.drive_gain_hit ?? 0} / ${fd.sa_gain_hit ?? 0}</div></div>
+  `;
+}
+
+function buildFrameMeter() {
+  const a = state.action;
+  const fd = state.frameDataMap.get(a.action_id);
+  const strikeRanges = a.hitboxes.filter(h => h.type !== "ProxGuard");
+  const invulnRanges = a.hurtboxes.filter(h => h.immune && h.immune !== 0);
+
+  let firstActive = Infinity, lastActive = -1;
+  for (const h of strikeRanges) {
+    firstActive = Math.min(firstActive, h.start_frame);
+    lastActive = Math.max(lastActive, h.end_frame);
+  }
+
+  els.frameMeter.innerHTML = "";
+  for (let f = 1; f <= state.maxFrame; f++) {
+    const cell = document.createElement("div");
+    cell.className = "fcell";
+    const isHit = strikeRanges.some(h => f >= h.start_frame && f <= h.end_frame);
+    const isInv = invulnRanges.some(h => f >= h.start_frame && f <= h.end_frame);
+    if (isHit) cell.classList.add("active-hit");
+    else if (firstActive !== Infinity && f < firstActive) cell.classList.add("startup");
+    else if (lastActive !== -1 && f > lastActive) cell.classList.add("recovery");
+    if (isInv) cell.classList.add("invuln");
+    if (f === state.frame) cell.classList.add("current");
+    if (f === 1 || f % 5 === 0 || isHit) cell.textContent = f;
+    cell.dataset.frame = f;
+    cell.onmousedown = () => {
+      state.frame = f;
+      state.playing = false;
+      els.btnPlay.textContent = "▶ 播放";
+      render();
+    };
+    cell.onmouseenter = (e) => {
+      if (e.buttons === 1) {
+        state.frame = f;
+        render();
+      }
+    };
+    els.frameMeter.appendChild(cell);
+  }
+}
+
+function getDispAtFrame(actionId, f) {
+  const d = state.dispMap.get(actionId);
+  if (!d || !d.dx || d.dx.length === 0) return { dx: 0, dy: 0, has: false };
+  const idx = Math.max(0, Math.min(f - 1, d.dx.length - 1));
+  return { dx: d.dx[idx], dy: d.dy[idx] || 0, has: true, data: d };
+}
+
+function drawDispSparkline(actionId, currentFrame) {
+  const d = state.dispMap.get(actionId);
+  if (!d) {
+    els.dispCard.style.display = "none";
+    return;
+  }
+  els.dispCard.style.display = "block";
+  els.dispSummary.textContent = `Max ${d.max_dx >= 0 ? "+" : ""}${d.max_dx} / End ${d.final_dx >= 0 ? "+" : ""}${d.final_dx}`;
+
+  const c = els.dispCanvas;
+  const rect = c.getBoundingClientRect();
+  const dpr = window.devicePixelRatio || 1;
+  const cw = Math.max(100, Math.floor(rect.width));
+  const ch = Math.max(48, Math.floor(rect.height));
+  c.width = cw * dpr;
+  c.height = ch * dpr;
+  const g = c.getContext("2d");
+  g.setTransform(dpr, 0, 0, dpr, 0, 0);
+  g.clearRect(0, 0, cw, ch);
+
+  const n = Math.min(state.maxFrame, d.dx.length);
+  const minV = Math.min(0, d.min_dx);
+  const maxV = Math.max(1, d.max_dx);
+  const pad = 6;
+  const mapX = (i) => pad + (n <= 1 ? 0 : (i / (n - 1)) * (cw - pad * 2));
+  const mapY = (v) => ch - pad - ((v - minV) / (maxV - minV || 1)) * (ch - pad * 2);
+
+  // Zero line
+  const y0 = mapY(0);
+  g.strokeStyle = "rgba(139,155,180,0.35)";
+  g.lineWidth = 1;
+  g.beginPath(); g.moveTo(pad, y0); g.lineTo(cw - pad, y0); g.stroke();
+
+  // dx curve
+  g.strokeStyle = "#38bdf8";
+  g.lineWidth = 2;
+  g.beginPath();
+  for (let i = 0; i < n; i++) {
+    const x = mapX(i), y = mapY(d.dx[i]);
+    if (i === 0) g.moveTo(x, y); else g.lineTo(x, y);
+  }
+  g.stroke();
+
+  // Playhead
+  const fi = Math.max(0, Math.min(currentFrame - 1, n - 1));
+  const px = mapX(fi), py = mapY(d.dx[fi]);
+  g.strokeStyle = "rgba(255,255,255,0.6)";
+  g.lineWidth = 1;
+  g.beginPath(); g.moveTo(px, 2); g.lineTo(px, ch - 2); g.stroke();
+  g.fillStyle = "#fff";
+  g.beginPath(); g.arc(px, py, 3, 0, Math.PI * 2); g.fill();
+}
+
+function collectBoxesForFrame(action, f, offX = 0, offY = 0) {
+  const shift = (b) => ({
+    ...b,
+    cx: Math.round((b.cx + offX) * 10) / 10,
+    cy: Math.round((b.cy + offY) * 10) / 10,
+    x1: Math.round((b.x1 + offX) * 10) / 10,
+    y1: Math.round((b.y1 + offY) * 10) / 10,
+    x2: Math.round((b.x2 + offX) * 10) / 10,
+    y2: Math.round((b.y2 + offY) * 10) / 10,
+  });
+  const out = [];
+  // Draw order: Pushbox -> ProxGuard -> ThrowHurt -> Hurtbox -> OtherBox -> Hitbox (on top!)
+  if (isLayerOn("Pushbox")) {
+    for (const p of action.pushboxes) {
+      if (f >= p.start_frame && f <= p.end_frame && p.box && !p.box.unresolved) {
+        out.push({ category: "Pushbox", label: "Pushbox", color: "#facc15", fillAlpha: 0.16, dashed: false, ...shift(p.box), meta: `attr=${p.attribute}` });
+      }
+    }
+  }
+  if (isLayerOn("ProxGuard")) {
+    for (const h of action.hitboxes) {
+      if (h.type === "ProxGuard" && f >= h.start_frame && f <= h.end_frame) {
+        for (const b of h.boxes) {
+          if (!b.unresolved) out.push({ category: "ProxGuard", label: "ProxGuard", color: "#94a3b8", fillAlpha: 0.08, dashed: true, ...shift(b), meta: `guard=${h.guard}` });
+        }
+      }
+    }
+  }
+  for (const h of action.hurtboxes) {
+    if (f >= h.start_frame && f <= h.end_frame) {
+      const inv = h.immune && h.immune !== 0;
+      if (isLayerOn("ThrowHurt")) {
+        for (const b of h.throw) {
+          if (!b.unresolved) out.push({ category: "ThrowHurt", label: "ThrowHurt", color: inv ? "#fde047" : "#a3e635", fillAlpha: 0.12, dashed: true, ...shift(b), meta: `immune=${h.immune}` });
+        }
+      }
+      if (isLayerOn("Hurtbox")) {
+        for (const [sub, list] of [["Head", h.head], ["Body", h.body], ["Leg", h.leg]]) {
+          for (const b of list) {
+            if (!b.unresolved) out.push({ category: "Hurtbox", label: `Hurt:${sub}`, color: inv ? "#fde047" : "#22d3ee", fillAlpha: inv ? 0.10 : 0.18, dashed: inv, ...shift(b), meta: `immune=${h.immune}` });
+          }
+        }
+      }
+    }
+  }
+  if (isLayerOn("OtherBox")) {
+    for (const o of action.other_boxes) {
+      if (f >= o.start_frame && f <= o.end_frame) {
+        for (const b of o.boxes) {
+          if (!b.unresolved) out.push({ category: "OtherBox", label: `Other(t${o.collision_type})`, color: "#818cf8", fillAlpha: 0.22, dashed: false, ...shift(b), meta: `tf=${o.type_flag}` });
+        }
+      }
+    }
+  }
+  for (const h of action.hitboxes) {
+    if (h.type === "ProxGuard") continue;
+    if (f >= h.start_frame && f <= h.end_frame && isLayerOn(h.type)) {
+      const color = h.type === "Throw" ? "#d946ef" : (h.type === "Projectile" ? "#f97316" : "#ff3b5c");
+      for (const b of h.boxes) {
+        if (!b.unresolved) out.push({ category: h.type, label: `Hit:${h.type}`, color, fillAlpha: 0.34, dashed: false, ...shift(b), meta: `hit_id=${h.hit_id} ad=${h.attack_data_id} ${h.guard}` });
+      }
+    }
+  }
+  return out;
+}
+
+function worldToScreen(wx, wy, w, h) {
+  const sx = w * 0.42 + (wx - state.cam.x) * state.cam.scale;
+  const sy = h * 0.78 - (wy - state.cam.y + 95) * state.cam.scale;
+  return [sx, sy];
+}
+
+function resizeCanvas() {
+  const rect = els.canvasContainer.getBoundingClientRect();
+  const dpr = window.devicePixelRatio || 1;
+  els.canvas.width = Math.max(1, Math.floor(rect.width * dpr));
+  els.canvas.height = Math.max(1, Math.floor(rect.height * dpr));
+  ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+  return { w: rect.width, h: rect.height };
+}
+
+function render() {
+  if (!state.action) return;
+  const { w, h } = resizeCanvas();
+  ctx.clearRect(0, 0, w, h);
+
+  // Update readout & frame meter highlight
+  els.frameReadout.innerHTML = `F ${state.frame} <span>/ ${state.maxFrame}</span>`;
+  for (const cell of els.frameMeter.children) {
+    cell.classList.toggle("current", Number(cell.dataset.frame) === state.frame);
+  }
+
+  // Draw grid
+  const step = 50;
+  const minWx = Math.floor((state.cam.x - (w * 0.42) / state.cam.scale) / step) * step;
+  const maxWx = Math.ceil((state.cam.x + (w * 0.58) / state.cam.scale) / step) * step;
+  const minWy = Math.floor((state.cam.y - 95 - (h * 0.22) / state.cam.scale) / step) * step;
+  const maxWy = Math.ceil((state.cam.y - 95 + (h * 0.78) / state.cam.scale) / step) * step;
+
+  ctx.lineWidth = 1;
+  ctx.font = "10px monospace";
+  for (let wx = minWx; wx <= maxWx; wx += step) {
+    const [sx] = worldToScreen(wx, 0, w, h);
+    ctx.strokeStyle = wx === 0 ? "rgba(255,255,255,0.22)" : (wx % 100 === 0 ? "rgba(255,255,255,0.08)" : "rgba(255,255,255,0.035)");
+    ctx.beginPath(); ctx.moveTo(sx, 0); ctx.lineTo(sx, h); ctx.stroke();
+    if (wx % 100 === 0) {
+      const [, gy] = worldToScreen(wx, 0, w, h);
+      ctx.fillStyle = "rgba(139,155,180,0.65)";
+      ctx.fillText(String(wx), sx + 3, Math.min(h - 6, Math.max(14, gy + 12)));
+    }
+  }
+  for (let wy = minWy; wy <= maxWy; wy += step) {
+    const [, sy] = worldToScreen(0, wy, w, h);
+    ctx.strokeStyle = wy === 0 ? "rgba(56,189,248,0.55)" : (wy % 100 === 0 ? "rgba(255,255,255,0.08)" : "rgba(255,255,255,0.035)");
+    ctx.lineWidth = wy === 0 ? 2 : 1;
+    ctx.beginPath(); ctx.moveTo(0, sy); ctx.lineTo(w, sy); ctx.stroke();
+    if (wy % 100 === 0 && wy !== 0) {
+      const [ox] = worldToScreen(0, wy, w, h);
+      ctx.fillStyle = "rgba(139,155,180,0.65)";
+      ctx.fillText(String(wy), Math.max(6, Math.min(w - 30, ox + 4)), sy - 3);
+    }
+  }
+
+  // Origin marker (start feet at 0,0) & displacement trail
+  const disp = getDispAtFrame(state.action.action_id, state.frame);
+  const offX = state.applyDisp ? disp.dx : 0;
+  const offY = state.applyDisp ? disp.dy : 0;
+  els.dispReadout.textContent = disp.has ? `ΔX:${disp.dx >= 0 ? "+" : ""}${disp.dx.toFixed(1)}${disp.dy ? " ΔY:" + disp.dy.toFixed(1) : ""}` : "";
+  drawDispSparkline(state.action.action_id, state.frame);
+
+  const [ox0, oy0] = worldToScreen(0, 0, w, h);
+  const [ox, oy] = worldToScreen(offX, offY, w, h);
+  if (state.applyDisp && disp.has && (offX !== 0 || offY !== 0)) {
+    // Draw trajectory trail from start origin to current root
+    ctx.save();
+    ctx.strokeStyle = "rgba(56,189,248,0.85)";
+    ctx.lineWidth = 2.5;
+    ctx.beginPath();
+    ctx.moveTo(ox0, oy0);
+    ctx.lineTo(ox, oy);
+    ctx.stroke();
+    // Start origin ghost ring
+    ctx.strokeStyle = "rgba(139,155,180,0.8)";
+    ctx.lineWidth = 1.5;
+    ctx.beginPath(); ctx.arc(ox0, oy0, 4, 0, Math.PI * 2); ctx.stroke();
+    ctx.restore();
+  }
+  ctx.fillStyle = "#38bdf8";
+  ctx.beginPath(); ctx.arc(ox, oy, 4.5, 0, Math.PI * 2); ctx.fill();
+
+  // Draw boxes
+  const boxes = collectBoxesForFrame(state.action, state.frame, offX, offY);
+  state.renderedBoxes = [];
+  for (const b of boxes) {
+    const [sx1, sy2] = worldToScreen(b.x1, b.y1, w, h);
+    const [sx2, sy1] = worldToScreen(b.x2, b.y2, w, h);
+    const bw = sx2 - sx1;
+    const bh = sy2 - sy1;
+
+    ctx.save();
+    ctx.fillStyle = hexToRgba(b.color, b.fillAlpha);
+    ctx.strokeStyle = b.color;
+    ctx.lineWidth = (state.hoveredBox === b) ? 2.5 : 1.5;
+    if (b.dashed) ctx.setLineDash([5, 3]);
+    ctx.fillRect(sx1, sy1, bw, bh);
+    ctx.strokeRect(sx1, sy1, bw, bh);
+    ctx.restore();
+
+    state.renderedBoxes.push({ ...b, sx1, sy1, sx2, sy2 });
+  }
+
+  // Update right-hand box inspector
+  els.boxCountBadge.textContent = String(boxes.length);
+  els.activeBoxList.innerHTML = boxes.map(b => `
+    <div class="box-row" style="border-left-color:${b.color}">
+      <div class="top"><span>${b.label} (#${b.box_id})</span><span>${b.meta}</span></div>
+      <div class="coords">X:[${b.x1}, ${b.x2}] Y:[${b.y1}, ${b.y2}] (${b.hw * 2}×${b.hh * 2})</div>
+    </div>
+  `).join("") || `<div style="color:var(--muted);font-size:12px;">当前帧无激活判定框</div>`;
+}
+
+function hexToRgba(hex, alpha) {
+  const r = parseInt(hex.slice(1, 3), 16);
+  const g = parseInt(hex.slice(3, 5), 16);
+  const b = parseInt(hex.slice(5, 7), 16);
+  return `rgba(${r},${g},${b},${alpha})`;
+}
+
+function loop(ts) {
+  if (state.playing && state.action) {
+    if (!state.lastTs) state.lastTs = ts;
+    const dt = (ts - state.lastTs) / 1000;
+    state.lastTs = ts;
+    state.accum += dt * 60 * state.speed;
+    if (state.accum >= 1) {
+      const steps = Math.floor(state.accum);
+      state.accum -= steps;
+      state.frame += steps;
+      if (state.frame > state.maxFrame) {
+        if (state.loop) state.frame = 1;
+        else {
+          state.frame = state.maxFrame;
+          state.playing = false;
+          els.btnPlay.textContent = "▶ 播放";
+        }
+      }
+      render();
+    }
+  } else {
+    state.lastTs = 0;
+  }
+  requestAnimationFrame(loop);
+}
+
+// Event bindings
+els.charSelect.onchange = () => loadCharacter(Number(els.charSelect.value));
+els.moveSearch.oninput = () => { state.search = els.moveSearch.value; renderMoveList(); };
+document.querySelectorAll(".pill-btn").forEach(btn => {
+  btn.onclick = () => {
+    document.querySelectorAll(".pill-btn").forEach(b => b.classList.remove("active"));
+    btn.classList.add("active");
+    state.filter = btn.dataset.filter;
+    renderMoveList();
+  };
+});
+
+els.btnPlay.onclick = () => {
+  state.playing = !state.playing;
+  els.btnPlay.textContent = state.playing ? "⏸ 暂停" : "▶ 播放";
+};
+els.btnPrev.onclick = () => {
+  state.playing = false; els.btnPlay.textContent = "▶ 播放";
+  state.frame = state.frame <= 1 ? state.maxFrame : state.frame - 1;
+  render();
+};
+els.btnNext.onclick = () => {
+  state.playing = false; els.btnPlay.textContent = "▶ 播放";
+  state.frame = state.frame >= state.maxFrame ? 1 : state.frame + 1;
+  render();
+};
+els.speedSelect.onchange = () => { state.speed = Number(els.speedSelect.value); };
+els.chkLoop.onchange = () => { state.loop = els.chkLoop.checked; };
+els.chkApplyDisp.onchange = () => { state.applyDisp = els.chkApplyDisp.checked; render(); };
+els.btnResetView.onclick = () => { state.cam = { x: 40, y: 95, scale: 2.1 }; render(); };
+
+// Pan, zoom, hover
+els.canvasContainer.onwheel = (e) => {
+  e.preventDefault();
+  const factor = e.deltaY < 0 ? 1.12 : 0.89;
+  state.cam.scale = Math.max(0.4, Math.min(10, state.cam.scale * factor));
+  render();
+};
+els.canvasContainer.onmousedown = (e) => {
+  if (e.target !== els.canvas) return;
+  state.dragging = true;
+  state.dragStart = { x: e.clientX, y: e.clientY, camX: state.cam.x, camY: state.cam.y };
+};
+window.onmouseup = () => { state.dragging = false; };
+window.onmousemove = (e) => {
+  if (state.dragging) {
+    const dx = e.clientX - state.dragStart.x;
+    const dy = e.clientY - state.dragStart.y;
+    state.cam.x = state.dragStart.camX - dx / state.cam.scale;
+    state.cam.y = state.dragStart.camY + dy / state.cam.scale;
+    render();
+    return;
+  }
+  const rect = els.canvas.getBoundingClientRect();
+  const mx = e.clientX - rect.left;
+  const my = e.clientY - rect.top;
+  if (mx < 0 || my < 0 || mx > rect.width || my > rect.height) {
+    els.tooltip.style.display = "none";
+    return;
+  }
+  // Find topmost box under cursor
+  let hit = null;
+  for (let i = state.renderedBoxes.length - 1; i >= 0; i--) {
+    const b = state.renderedBoxes[i];
+    if (mx >= b.sx1 && mx <= b.sx2 && my >= b.sy1 && my <= b.sy2) {
+      hit = b;
+      break;
+    }
+  }
+  if (hit) {
+    els.tooltip.style.display = "block";
+    els.tooltip.style.left = (mx + 14) + "px";
+    els.tooltip.style.top = (my + 14) + "px";
+    els.tooltip.innerHTML = `
+      <div style="color:${hit.color};font-weight:700">${hit.label} (box #${hit.box_id})</div>
+      <div>X: [${hit.x1}, ${hit.x2}]  Y: [${hit.y1}, ${hit.y2}]</div>
+      <div>Center: (${hit.cx}, ${hit.cy})  Half: (${hit.hw}, ${hit.hh})</div>
+      <div style="color:var(--muted)">${hit.meta}</div>
+    `;
+  } else {
+    els.tooltip.style.display = "none";
+  }
+};
+
+// Keyboard shortcuts
+window.onkeydown = (e) => {
+  if (document.activeElement === els.moveSearch) return;
+  if (e.code === "Space") { e.preventDefault(); els.btnPlay.click(); }
+  else if (e.code === "ArrowLeft" || e.key === ",") { e.preventDefault(); els.btnPrev.click(); }
+  else if (e.code === "ArrowRight" || e.key === ".") { e.preventDefault(); els.btnNext.click(); }
+};
+window.onresize = () => render();
+
+init();
+</script>
+</body>
+</html>

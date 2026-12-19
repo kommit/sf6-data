@@ -1,0 +1,22 @@
+# Private local configuration
+.env
+
+# Extracted game binaries & generated outputs
+extracted/
+output/
+viewer/manifest.json
+
+# Large raw reference downloads (minimal subset lives in data/)
+rszsf6.json
+RE_RSZ.bt
+SF6_STM_Release.list
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db

@@ -1,0 +1,8461 @@
+{
+  "12031038": {
+    "crc": "997cffab",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "CommandSub",
+        "native": false,
+        "original_type": "CharacterAsset.CommandParamN[]",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.CommandParams"
+  },
+  "13669b2a": {
+    "crc": "addf7015",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Visible",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PartsID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ChainGroup",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttachTo",
+        "native": false,
+        "original_type": "CharacterAsset.EAttachTarget",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttachJoint",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionStartFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionEndFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.ModelPartsKey"
+  },
+  "14d1a9da": {
+    "crc": "4a67acb9",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "DriveGaugeCondition",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.AssistComboCondition.eDriveGaugeCondition",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "UniqueParam0",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.AssistComboCondition.eUniqueParamCondition",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "UniqueParam1",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.AssistComboCondition.eUniqueParamCondition",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "UniqueParam2",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.AssistComboCondition.eUniqueParamCondition",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "UniqueParam3",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.AssistComboCondition.eUniqueParamCondition",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.AssistComboRecipeData.AssistComboCondition"
+  },
+  "1bdeea37": {
+    "crc": "87cc3334",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "CharacterAsset.EMergeType",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Option",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FCurveU",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FCurveL",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.MergeKey"
+  },
+  "22468ace": {
+    "crc": "378c4851",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Category",
+        "native": false,
+        "original_type": "CharacterAsset.ShapeBase.ShapeCategory",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NormalShapeId",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NormalShapeId_Flip",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.NormalShapeIdData"
+  },
+  "2a4f5fb0": {
+    "crc": "b0ab7003",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "ProgressNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ExtNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "JudgeType",
+        "native": false,
+        "original_type": "CharacterAsset.EMissionJudgeType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "CheckType",
+        "native": false,
+        "original_type": "CharacterAsset.EMissionCheckType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "StyleNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "TriggerNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ExActionType",
+        "native": false,
+        "original_type": "CharacterAsset.EMissionExActionType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SkillID",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "StrengthType",
+        "native": false,
+        "original_type": "app.FighterSkillUIDef.StrengthType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Option1Type",
+        "native": false,
+        "original_type": "CharacterAsset.EMissionOption1Type",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Option2Type",
+        "native": false,
+        "original_type": "CharacterAsset.EMissionOption2Type",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Flags",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NextStepNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.Mission.ParamInfo"
+  },
+  "2cab8dd5": {
+    "crc": "81865c47",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsGlobalWind",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "GlobalWindData",
+        "native": false,
+        "original_type": "app.battle.WindKey.GlobalWindSetting",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ChainType",
+        "native": false,
+        "original_type": "app.battle.WindKey.ChainWindType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ChainInternalType",
+        "native": false,
+        "original_type": "app.battle.WindKey.ChainInternalWindType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ChainWindId",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "ChainWindTagList",
+        "native": false,
+        "original_type": "System.Collections.Generic.List`1<app.battle.WindKey.ChainWindTag>",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "EnableChainGroupPresetID",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ChainGroupPresetID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "EnableChainGroupPresetIDReset",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ChainGroupPresetIDReset",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "EnableUniqueParamWind",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttachJointHash",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 16,
+        "array": false,
+        "name": "Offset",
+        "native": false,
+        "original_type": "via.vec3",
+        "size": 16,
+        "type": "Vec3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "GenType",
+        "native": false,
+        "original_type": "app.battle.WindKey.WindGenerateType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 16,
+        "array": false,
+        "name": "Direction",
+        "native": false,
+        "original_type": "via.vec3",
+        "size": 16,
+        "type": "Vec3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindRadius",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPower",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsHavokWindRate",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "HavokWindRate",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      }
+    ],
+    "name": "app.battle.WindKey"
+  },
+  "2d7aa924": {
+    "crc": "de174e1f",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Normal",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerInput",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Casual",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerInput",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Easy",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerInput",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Super",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerInput",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionList",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Action",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Function",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ActionSub",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "CommandDir",
+        "native": false,
+        "original_type": "CharacterAsset.ECommandDir",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "GaugeScaling",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CommandGroup",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TurnAround",
+        "native": false,
+        "original_type": "CharacterAsset.ETurnAround",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ActionDir",
+        "native": false,
+        "original_type": "CharacterAsset.EActionDir",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ComboScaling",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Tags",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerTags",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Condition",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerCondition",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Gauge",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerGauge",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WtmParam",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerWTMParam",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.Trigger"
+  },
+  "2f5d29a": {
+    "crc": "6d9e924",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Enable",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsAffectedRollforward",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ElementID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "app.vfx.VfxData"
+  },
+  "31fc4f56": {
+    "crc": "e96e13c2",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "Commands",
+        "native": false,
+        "original_type": "CharacterAsset.CommandParams[]",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.CommandParamSub"
+  },
+  "342e2cb9": {
+    "crc": "1accc2c5",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "TimeLimit",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OffensiveScale",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DefensiveScale",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "GaugeGainRatio",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MoveSpeedScale",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "LifeFluctuation",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "FluctuationSA",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FocusRecoverNM",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FocusRecoverNMA",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FocusRecoverIC",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FocusRecoverICA",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cBasic"
+  },
+  "35694e33": {
+    "crc": "7efe24ff",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FocusTarget0",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      }
+    ],
+    "name": "CharacterAsset.Params.GaugeEx"
+  },
+  "380759c6": {
+    "crc": "9d21c176",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitStopOwner",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitStopTarget",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DownTime",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MutekiTime",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttackOwnerID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttackTargetID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ScreenVibID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "AttackOwner",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "AttackTarget",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "ScreenVib",
+        "native": false,
+        "original_type": "System.Guid",
+        "size": 16,
+        "type": "Guid"
+      }
+    ],
+    "name": "CharacterAsset.Params.Timer"
+  },
+  "384f509d": {
+    "crc": "1fe1e369",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "FOV",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Roll",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "bInterpolation",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IgnoreHitStop",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CurveParam",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OutTime",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "_FocusDistance",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Position",
+        "native": false,
+        "original_type": "CharacterAsset.CameraOffsetData",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Interest",
+        "native": false,
+        "original_type": "CharacterAsset.CameraOffsetData",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Touch",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "BoxList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.CameraKey"
+  },
+  "38645b33": {
+    "crc": "d70bdc01",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "StandNorm",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cInterp.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "StandWeak",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cInterp.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CrouchNorm",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cInterp.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CrouchWeak",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cInterp.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AirNorm",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cInterp.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AirWeak",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cInterp.Info",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cInterp"
+  },
+  "3afdd94a": {
+    "crc": "e61cfeab",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "Timer",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Flags",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Option",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.WorldKey"
+  },
+  "3b558e4": {
+    "crc": "7bd65ac1",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "ValueType",
+        "native": false,
+        "original_type": "CharacterAsset.EPlaceType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "PosList",
+        "native": false,
+        "original_type": "via.sfix[]",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Start",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "End",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      }
+    ],
+    "name": "CharacterAsset.BGPlaceKey"
+  },
+  "3dd99fad": {
+    "crc": "708622ef",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "OKLever",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "NGLever",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "TriggerID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Delay",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsContinuedWhileDelayCount",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ConditionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NextInputDelay",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NextInputLimit",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ForceEndFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ConditionErrorEndFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "PrecedeFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AvaliableToReserveInCancelAfterThisFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsConsideringTriggerItsSameSkillID",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsNoCheckCommandNo",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsNeedCharge",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsEndAtNormal",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsCheckCommandTriggerable",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ChargeID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WTComboData",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.WTComboData",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "ConditionTriggers",
+        "native": false,
+        "original_type": "System.Collections.Generic.List`1<CharacterAsset.AssistComboRecipeData.ConditionTriggerData>",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AssistComboCondition",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.AssistComboCondition",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.AssistComboRecipeData.ComboData"
+  },
+  "3ef971f1": {
+    "crc": "60f91696",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "PartsID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MasterID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsON",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttachTo",
+        "native": false,
+        "original_type": "CharacterAsset.EAttachTarget",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "JointHash",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Position",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Rotation",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      }
+    ],
+    "name": "app.PropsInf"
+  },
+  "3f4a744c": {
+    "crc": "4db33334",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Visible",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PartsID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ChainGroup",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttachTo",
+        "native": false,
+        "original_type": "CharacterAsset.EAttachTarget",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttachJoint",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "LocalPosition",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "LocalRotation",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      }
+    ],
+    "name": "CharacterAsset.PropsKey"
+  },
+  "408836f2": {
+    "crc": "4c9fc2a1",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "CharacterAsset.EMergeType",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "ValidCharaID",
+        "native": false,
+        "original_type": "System.UInt64",
+        "size": 8,
+        "type": "U64"
+      }
+    ],
+    "name": "CharacterAsset.FacialMergeKey"
+  },
+  "4c7f3790": {
+    "crc": "7ead265b",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "DefaultProps",
+        "native": false,
+        "original_type": "app.PropsInf[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "CommonProps",
+        "native": false,
+        "original_type": "app.PropsInf[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "TargetProps",
+        "native": false,
+        "original_type": "app.PropsInf[]",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cParts"
+  },
+  "4cf7e32d": {
+    "crc": "4fbb9cc4",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Flags",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.ActionCategory"
+  },
+  "4da09f2f": {
+    "crc": "945cea58",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Entity",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Vitality",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Gauge",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "RecoverDrvJust",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "RecoverDrvNorm",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ArmorPoint",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ArmorTimer",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "SizeU",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "SizeD",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "SizeF",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "SizeB",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FootJointHeight",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FootTipJointHeight",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "WidthZ",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attribute",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Weight",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Priority0",
+        "native": false,
+        "original_type": "CharacterAsset.ECharaPriority",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MaxShotNum",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MultiJumpCount",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FlySpeed",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "TriangleJumpHeight",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "AirDashHeight",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Physique",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueDesc",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.PersonalData"
+  },
+  "4f416c04": {
+    "crc": "621736c7",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Condition",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "CollisionType",
+        "native": false,
+        "original_type": "FAB.COLLISION.DAMG_TYPE",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Immune",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Extend",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Level",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "TypeFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AtemiDataListIndex",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_X",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_Y",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "HeadList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "BodyList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "LegList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "ThrowList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.DamageCollisionKey"
+  },
+  "50a104c8": {
+    "crc": "d6f7e756",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "OKPara",
+        "native": false,
+        "original_type": "CharacterAsset.ChargeParamKey",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OKKey",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NGPara",
+        "native": false,
+        "original_type": "CharacterAsset.ChargeParamKey",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NGKey",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.ChargeParamST"
+  },
+  "50ff71d9": {
+    "crc": "f676d595",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "OperationFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SystemFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.ExtSwitchKey"
+  },
+  "5468af0f": {
+    "crc": "b18f113c",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "VGaugeHealType",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.TeamInfo.ERecoveryType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "VGaugePoint",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SGaugeHealType",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.TeamInfo.ERecoveryType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SGaugeStock",
+        "native": false,
+        "original_type": "app.training.TM_SA_STOCK",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "DGaugeHealType",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.TeamInfo.ERecoveryType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "DGaugeStock",
+        "native": false,
+        "original_type": "app.training.TM_DG_STOCK",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "DummyActionType",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.TeamInfo.EDummyActionType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "GuardType",
+        "native": false,
+        "original_type": "app.training.TM_GS_GUARD_TYPE",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CounterType",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.TeamInfo.ECounterType",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.Mission.TeamInfo"
+  },
+  "55c68c86": {
+    "crc": "d6995cee",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "SoundID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.SoundStateKey"
+  },
+  "564f19c7": {
+    "crc": "2f7eb1db",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionList",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Action",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attr",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "CharacterAsset.EBranchType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "TriggerID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param00",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param01",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param02",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param03",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param04",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param05",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.BranchKey"
+  },
+  "5c549c14": {
+    "crc": "fd1b13e4",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Core",
+        "native": false,
+        "original_type": "CharacterAsset.ProjectileData.VfxInfo",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Aura",
+        "native": false,
+        "original_type": "CharacterAsset.ProjectileData.VfxInfo",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FadeAway",
+        "native": false,
+        "original_type": "CharacterAsset.ProjectileData.VfxInfo",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "VfxCategory",
+        "native": false,
+        "original_type": "app.vfx.VfxCategory",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "VfxID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsOneShot",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MeshID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "StencilType",
+        "native": false,
+        "original_type": "CharacterAsset.EShotStencilType",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ExtID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "VisualOffset",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Scale",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "JointHash",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "JointOffset",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttrX",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Killed",
+        "native": false,
+        "original_type": "CharacterAsset.ProjectileData.Interrupt",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Category",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ShotLevel",
+        "native": false,
+        "original_type": "CharacterAsset.EShotLevel",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ClashType",
+        "native": false,
+        "original_type": "CharacterAsset.EShotClashType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Reflect",
+        "native": false,
+        "original_type": "CharacterAsset.EShotReflect",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attr0",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitCount",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitSpan",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitAfterFrame",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitStopOverride",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "TargetScatter",
+        "native": false,
+        "original_type": "via.Int3",
+        "size": 12,
+        "type": "Int3"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "RangeU",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "RangeD",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "RangeF",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "RangeB",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "WallRangeF",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "WallRangeB",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "LifeTime",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "Life",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Kind",
+        "native": false,
+        "original_type": "CharacterAsset.EShotKind",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ShotStopFadeOutTime",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "HitDeathID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "GuardDeathID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "RangeDeathID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "GroundDeathID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CounteractID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.ProjectileData"
+  },
+  "5d13320a": {
+    "crc": "579193e",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MainFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FollowFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MarginFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.ActionFrame"
+  },
+  "5e96eed5": {
+    "crc": "6dfefcac",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Attr",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "DestCoeff",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueCoeffDesc",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Root",
+        "native": false,
+        "original_type": "CharacterAsset.AttackDataBaseInfo",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.AttackDataBase"
+  },
+  "5fc0a2dd": {
+    "crc": "e63df91d",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionStartFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionEndFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "ValidCharaID",
+        "native": false,
+        "original_type": "System.UInt64",
+        "size": 8,
+        "type": "U64"
+      }
+    ],
+    "name": "CharacterAsset.FacialAutoKey"
+  },
+  "5fca400a": {
+    "crc": "a2bfbf2e",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Kind",
+        "native": false,
+        "original_type": "BCM.ASSIST_COMBO_RECIPE.ASSIST_COMBO_KIND",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Data",
+        "native": false,
+        "original_type": "CharacterAsset.AssistComboRecipeData.ComboData[]",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.AssistComboRecipeData"
+  },
+  "648a6b34": {
+    "crc": "44887ad9",
+    "fields": [
+      {
+        "align": 8,
+        "array": false,
+        "name": "Flags",
+        "native": false,
+        "original_type": "System.UInt64",
+        "size": 8,
+        "type": "U64"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "KindLevel",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "KindSub",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.TriggerTags"
+  },
+  "663f14e5": {
+    "crc": "b35f51b9",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Entity",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionFrame",
+        "native": false,
+        "original_type": "CharacterAsset.ActionFrame",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "State",
+        "native": false,
+        "original_type": "CharacterAsset.ActionState",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Combo",
+        "native": false,
+        "original_type": "CharacterAsset.ActionCombo",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Inherit",
+        "native": false,
+        "original_type": "CharacterAsset.ActionInherit",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Projectile",
+        "native": false,
+        "original_type": "CharacterAsset.ActionProjectile",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Category",
+        "native": false,
+        "original_type": "CharacterAsset.ActionCategory",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.Action"
+  },
+  "6890bbc8": {
+    "crc": "d9564172",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "DataIndex",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.ActionProjectile"
+  },
+  "6a660b22": {
+    "crc": "1b72c443",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Tag",
+        "native": false,
+        "original_type": "System.String",
+        "size": 4,
+        "type": "String"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindId",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPower",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "app.battle.WindKey.ChainWindTag"
+  },
+  "6b636194": {
+    "crc": "f83e1c5e",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionBank",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cInterp.Info"
+  },
+  "6bb85246": {
+    "crc": "47748951",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "OperationType",
+        "native": false,
+        "original_type": "CharacterAsset.ESteerOpeType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ValueType",
+        "native": false,
+        "original_type": "CharacterAsset.ESteerValType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MultiValueType",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetType",
+        "native": false,
+        "original_type": "CharacterAsset.ESteerTargetType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixValue",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixTargetOffsetX",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixTargetOffsetY",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixTargetOffsetZ",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "LimitAngle",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "CalcValueFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.SteerKey"
+  },
+  "6e6c1931": {
+    "crc": "d18e1be4",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "OK_Frame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "KEEP_Frame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "GroupBit",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Parameters",
+        "native": false,
+        "original_type": "CharacterAsset.ChargeParamST",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.ChargeParamSub"
+  },
+  "6ee935c5": {
+    "crc": "1061b1f3",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ComboAdd",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Juggle1st",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "JuggleAdd",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "JuggleLimit",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      }
+    ],
+    "name": "CharacterAsset.Params.Combo"
+  },
+  "7047d936": {
+    "crc": "d33295aa",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "CharacterAsset.LockID.RAW",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param01",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param02",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param03",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param04",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param05",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param06",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param07",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param08",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param09",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param10",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param11",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param12",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param13",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param14",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.LockKey"
+  },
+  "71ea334d": {
+    "crc": "40106693",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "OperationFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SystemFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.SwitchKey"
+  },
+  "7401c6b2": {
+    "crc": "5a3b42f7",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Condition",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "CollisionType",
+        "native": false,
+        "original_type": "FAB.COLLISION.HIT_BOX_TYPE",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "GuardBit",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "KindFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "HitOffset",
+        "native": false,
+        "original_type": "via.Int2",
+        "size": 8,
+        "type": "Int2"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttackDataListIndex",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_X",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_Y",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "BoxList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.AttackCollisionKey"
+  },
+  "753cbf29": {
+    "crc": "cdb5ed52",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "CharacterAsset.EEventType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param01",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param02",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param04",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param06",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param03",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param05",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param07",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.EventKey"
+  },
+  "756c918d": {
+    "crc": "ff72382",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "OperationType",
+        "native": false,
+        "original_type": "CharacterAsset.ESteerOpeType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ValueType",
+        "native": false,
+        "original_type": "CharacterAsset.ESteerValType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MultiValueType",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetType",
+        "native": false,
+        "original_type": "CharacterAsset.ESteerTargetType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixValue",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixTargetOffsetX",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixTargetOffsetY",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "FixTargetOffsetZ",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "LimitAngle",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "CalcValueFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.DriveSteerKey"
+  },
+  "79f592d2": {
+    "crc": "2644c60a",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "ID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.TimelineKey"
+  },
+  "7ab88661": {
+    "crc": "69858bc8",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Operation",
+        "native": false,
+        "original_type": "app.battle.VfxKey.eOperationType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OwnerType",
+        "native": false,
+        "original_type": "app.battle.VfxKey.eOwnerType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PartsID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "FighterID",
+        "native": false,
+        "original_type": "app.CHARA_ID",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "VfxType",
+        "native": false,
+        "original_type": "app.vfx.VfxID.eType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsAllEffects",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Category",
+        "native": false,
+        "original_type": "app.vfx.VfxCategory",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ContainerID",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "HitType",
+        "native": false,
+        "original_type": "nBattle.nHit.HIT_MARK",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitStrength",
+        "native": false,
+        "original_type": "nBattle.nHit.DAMAGE_CHARA",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "HitmarkID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DamageStatus",
+        "native": false,
+        "original_type": "nBattle.nHit.DAMAGE_KIND",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "BuffCondType",
+        "native": false,
+        "original_type": "app.vfx.EPVExpertBuffData.eConditionType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "BuffParam0",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "BuffParam1",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ElementID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "HitPos",
+        "native": false,
+        "original_type": "via.Sfix2",
+        "size": 8,
+        "type": "Sfix2"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Life",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "EndType",
+        "native": false,
+        "original_type": "app.battle.VfxKey.eEndType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsAffectedRollforward",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsUseCondition",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsUseColorGroup",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsUseWho",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ConditionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "app.battle.VfxKey"
+  },
+  "7bf0c18f": {
+    "crc": "a2ca6682",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Condition",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "CollisionType",
+        "native": false,
+        "original_type": "FAB.COLLISION.OTHER_BOX_TYPE",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TypeFlag",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "KindFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttackDataListIndex",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_X",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_Y",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "BoxList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.OtherCollisionKey"
+  },
+  "7dc5c1fc": {
+    "crc": "26325660",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ReleaseType",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attr2",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.Params.Throw"
+  },
+  "8370529a": {
+    "crc": "63f5748d",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "Version",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Entity",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Basic",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cBasic",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Skill",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cSkill",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "State",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cState",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Action",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cAction",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Motion",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cInterp",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Facial",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cFacial",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Parts",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cParts",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.StyleData"
+  },
+  "8508e4c4": {
+    "crc": "39c5239e",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Notice",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 8,
+        "array": true,
+        "name": "SelectTriggers",
+        "native": false,
+        "original_type": "System.UInt64[]",
+        "size": 8,
+        "type": "U64"
+      }
+    ],
+    "name": "CharacterAsset.TriggerGroup"
+  },
+  "8634617a": {
+    "crc": "3ffecc6",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionStartFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionEndFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IgnoreWTMConv",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.MotionKey"
+  },
+  "8690dd79": {
+    "crc": "ebee2b5b",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DamageKind",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ArmorPoint",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attr0",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attr1",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.Params.Advance"
+  },
+  "88353098": {
+    "crc": "828f6f8d",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Category",
+        "native": false,
+        "original_type": "CharacterAsset.ShapeBase.ShapeCategory",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "BlendShapeIdDatas",
+        "native": false,
+        "original_type": "CharacterAsset.BlendShapeIdData[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CurveValue",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.BlendShapeKey"
+  },
+  "8b204ae6": {
+    "crc": "eb18941e",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "OffsetX",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "OffsetY",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "SizeX",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "SizeY",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "PhyCoeffRateDesc",
+        "native": false,
+        "original_type": "CharacterAsset.HitRect16.RectPhysiqueCoeffRateDesc",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.HitRect16"
+  },
+  "8c8f8fde": {
+    "crc": "3b8c74cc",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Visible",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PartsID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ChainGroup",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttachTo",
+        "native": false,
+        "original_type": "CharacterAsset.EAttachTarget",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttachJoint",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.ChainPartsKey"
+  },
+  "8dc5b374": {
+    "crc": "e661960c",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Mode",
+        "native": false,
+        "original_type": "CharacterAsset.ESysCamMode",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitStopOwner",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitStopTarget",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "SlowNotch",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "SlowCount",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "IDs",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Touch",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "BoxList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.SystemCameraKey"
+  },
+  "8f366ae9": {
+    "crc": "a64a497d",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "RangeFix",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "RangeConditionType",
+        "native": false,
+        "original_type": "CharacterAsset.ERangeCond",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "VitalRatio",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "VitalRatioCondition",
+        "native": false,
+        "original_type": "CharacterAsset.ETriggerCondType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "JumpCommandLimit",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MultiJumpLimit",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "EffectLimit",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ShotCategoryFlag",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "UParamType",
+        "native": false,
+        "original_type": "CharacterAsset.EUParamType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "UParamCond",
+        "native": false,
+        "original_type": "CharacterAsset.ECompCond",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "UParamValue",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "State",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttackerLimit",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.TriggerCondition"
+  },
+  "8f5a847": {
+    "crc": "593ae63a",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "SoundID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "StopMode",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundStopMode",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsOverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "InBattle",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsHitFrameForcedTrigger",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PartsID",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      }
+    ],
+    "name": "CharacterAsset.PartsSEKey"
+  },
+  "8f630bee": {
+    "crc": "bb915ec2",
+    "fields": [
+      {
+        "align": 8,
+        "array": false,
+        "name": "TerminateState",
+        "native": false,
+        "original_type": "System.UInt64",
+        "size": 8,
+        "type": "U64"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "DelayState",
+        "native": false,
+        "original_type": "System.UInt64",
+        "size": 8,
+        "type": "U64"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cState"
+  },
+  "90035a32": {
+    "crc": "4dcce2f8",
+    "fields": [
+      {
+        "align": 16,
+        "array": true,
+        "name": "v0",
+        "native": true,
+        "original_type": "",
+        "size": 16,
+        "type": "Data"
+      },
+      {
+        "align": 16,
+        "array": true,
+        "name": "v1",
+        "native": true,
+        "original_type": "",
+        "size": 16,
+        "type": "Data"
+      },
+      {
+        "align": 16,
+        "array": true,
+        "name": "v2",
+        "native": true,
+        "original_type": "",
+        "size": 16,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v3",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v4",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v5",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v6",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v7",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v8",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      }
+    ],
+    "name": "via.AnimationCurve3D"
+  },
+  "90095d33": {
+    "crc": "c3721ef5",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "StopOwner",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "StopTarget",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      }
+    ],
+    "name": "CharacterAsset.ParryInfo"
+  },
+  "90fabd74": {
+    "crc": "f1ec591",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Axis",
+        "native": false,
+        "original_type": "CharacterAsset.EAxis",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Ratio",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "PosList",
+        "native": false,
+        "original_type": "via.sfix[]",
+        "size": 4,
+        "type": "Sfix"
+      }
+    ],
+    "name": "CharacterAsset.PlaceKey"
+  },
+  "94b2ec88": {
+    "crc": "f60fd39c",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionList",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Action",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.ProjectileData.Interrupt"
+  },
+  "9796ea5c": {
+    "crc": "50276094",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "SoundID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "StopMode",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundStopMode",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsOverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "InBattle",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsHitFrameForcedTrigger",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.ShellSEKey"
+  },
+  "9a0b1513": {
+    "crc": "8276d3fe",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "WTFighterActionTrigger",
+        "native": false,
+        "original_type": "app.worldtour.WTFighterActionTrigger.ID",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WTFighterActionStrength",
+        "native": false,
+        "original_type": "app.worldtour.WTFighterActionStrength",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "WTFighterActionIsAir",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.AssistComboRecipeData.WTComboData"
+  },
+  "9ac35bde": {
+    "crc": "aa415cba",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "TriggerID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "KeyInput",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ConditionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.AutoTriggerKey"
+  },
+  "9b3f867d": {
+    "crc": "1116fc9d",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "KOVoice",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "VcDelay",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Power",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Attr",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Priority",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ThrowSE",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ExtraSE",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ExtraSE2",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Voice",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.Params.Sound"
+  },
+  "a219ce62": {
+    "crc": "3073f50c",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "OffsetXRate",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueCoeffDesc",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OffsetYRate",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueCoeffDesc",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.ShotKey.PhysiqueCoeffRateDesc"
+  },
+  "a3168353": {
+    "crc": "5bd4a55d",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "SoundID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "FinishType",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundBGMFinish",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.BGMKey"
+  },
+  "a384904": {
+    "crc": "29d3376b",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "TitleName",
+        "native": false,
+        "original_type": "System.String",
+        "size": 4,
+        "type": "String"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "TitleUI",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PositionType",
+        "native": false,
+        "original_type": "CharacterAsset.EMissionPositionType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "PlayerInitX",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "EnemyInitX",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CameraInitX",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "EndDelayTime",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "EndDelayMargin",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "UGaugeType",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.StageInfo.EUniqueGaugeType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "UniqueGaugeStock",
+        "native": false,
+        "original_type": "app.training.UNIQUE_STOCK_TYPE",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "UniqueGaugeTimer",
+        "native": false,
+        "original_type": "app.training.UNIQUE_TIMER_TYPE",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Team",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.TeamInfo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Info",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.ParamInfo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "MissionType",
+        "native": false,
+        "original_type": "CharacterAsset.EMissionType",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.Mission.StageInfo"
+  },
+  "a57cbfbf": {
+    "crc": "232f29a8",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Operation",
+        "native": false,
+        "original_type": "CharacterAsset.EShotOperation",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "StyleIdx",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionId",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "PosOffset",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ScatterOffset",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "RotateOffset",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "PhyCoeff",
+        "native": false,
+        "original_type": "CharacterAsset.ShotKey.PhysiqueCoeffRateDesc",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ShotType",
+        "native": false,
+        "original_type": "CharacterAsset.EShotNormalType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SpawnFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.ShotKey"
+  },
+  "a9d5331f": {
+    "crc": "52470db6",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "_StartScaling",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ComboScaling",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "InstScaling",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      }
+    ],
+    "name": "CharacterAsset.ActionCombo"
+  },
+  "aa9c6377": {
+    "crc": "157c9409",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "ZuriRatio",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DamageRatio",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "ConvertRatio",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "RecoverRatio",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "GaugeRatio",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FocusRatio",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OwnerStop",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OwnerStopShell",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OwnerInvincible",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetStop",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetStopShell",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetInvincible",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OwnerStopAdd",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OwnerStopShellAdd",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetStopAdd",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetStopShellAdd",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ResistLimit",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "DamageVoice",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "SEType",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "SEPower",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "SEAttr",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ThrowDamageSE",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ExtraSE",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ExtraSE2",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitMark",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "HitMarkID",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      }
+    ],
+    "name": "CharacterAsset.AtemiData"
+  },
+  "ac512dae": {
+    "crc": "cb2b8e3e",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Axis",
+        "native": false,
+        "original_type": "CharacterAsset.EAxis",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "PosList",
+        "native": false,
+        "original_type": "via.sfix[]",
+        "size": 4,
+        "type": "Sfix"
+      }
+    ],
+    "name": "CharacterAsset.BonePlaceKey"
+  },
+  "adb4f658": {
+    "crc": "56901f69",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "OpeType",
+        "native": false,
+        "original_type": "CharacterAsset.EUniqueHitOpe",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param00",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param01",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param02",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param03",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param04",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.UniqueCollisionKey.Data"
+  },
+  "aefe8c5": {
+    "crc": "d236f5",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Category",
+        "native": false,
+        "original_type": "CharacterAsset.ShapeBase.ShapeCategory",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "BlendShapeId",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "BlendShapeId_Flip",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.BlendShapeIdData"
+  },
+  "af1dbfe3": {
+    "crc": "28d0c406",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "SoundID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetData",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundTargetType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetPos",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundTargetType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "StopMode",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundStopMode",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsOverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "InBattle",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.SEKey"
+  },
+  "afa13add": {
+    "crc": "b0f1f504",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Velocity",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Accelaleration",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "KindFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.ActionInherit"
+  },
+  "b03ad8ae": {
+    "crc": "95b6d561",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Hash",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.VoiceFacialData"
+  },
+  "b4c2ac4e": {
+    "crc": "672c723a",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Finish",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cAction.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Timeout",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cAction.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Revoke",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cAction.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Start",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cAction.Info",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Exit",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.cAction.Info",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cAction"
+  },
+  "ba75e7ed": {
+    "crc": "e086990c",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionStartFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionEndFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IgnoreWTMConv",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.SimpleMotionKey"
+  },
+  "baac168c": {
+    "crc": "fce0a5ef",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsLever",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Cond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "State",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.TriggerLevBut"
+  },
+  "bba59e4d": {
+    "crc": "10a4a54e",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "_LeverCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "_KeyCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.ChargeParamKey"
+  },
+  "bee317d8": {
+    "crc": "c2c35f38",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionStartFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionEndFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IgnoreWTMConv",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "_SelectType",
+        "native": false,
+        "original_type": "CharacterAsset.ECharaSelect",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "ValidCharaID",
+        "native": false,
+        "original_type": "System.UInt64",
+        "size": 8,
+        "type": "U64"
+      }
+    ],
+    "name": "CharacterAsset.ExtMotionKey"
+  },
+  "bfe6289": {
+    "crc": "b8134ce7",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Height",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Arm",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Leg",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      }
+    ],
+    "name": "CharacterAsset.PhysiqueDesc"
+  },
+  "c28bde7e": {
+    "crc": "269a85de",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "LoopCount",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "EndStateParam",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DrawPriority",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      }
+    ],
+    "name": "CharacterAsset.ActionState"
+  },
+  "c3a74fad": {
+    "crc": "14d67650",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "FloorTime",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FloorDestX",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FloorDestY",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "WallDestX",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "WallDestY",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "WallTime",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "WallStop",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.Params.Bound"
+  },
+  "c4b3b5ba": {
+    "crc": "61b551a1",
+    "fields": [
+      {
+        "align": 2,
+        "array": false,
+        "name": "Frame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "BCM.INPUT.TYPE.ID",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ChargeID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Parameters",
+        "native": false,
+        "original_type": "CharacterAsset.CommandParamST",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.CommandParamN"
+  },
+  "c6573de5": {
+    "crc": "75590c7f",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Data",
+        "native": false,
+        "original_type": "app.vfx.VfxData",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.ProjectileData.VfxInfo"
+  },
+  "c746db28": {
+    "crc": "5bee458a",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attr",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Prio",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.TriggerWTMParam"
+  },
+  "c9289a3c": {
+    "crc": "3bfdf129",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "SHC_GaugeNeed",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SHC_GaugeConsume",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "VitalNeed",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "VitalConsume",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ForceNeed",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ForceConsume",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.TriggerGauge"
+  },
+  "cec99373": {
+    "crc": "eab518b",
+    "fields": [
+      {
+        "align": 4,
+        "array": true,
+        "name": "NormalFCE",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.FaceInfo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Atck00FCE",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.FaceInfo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Atck10FCE",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.FaceInfo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Damg00FCE",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.FaceInfo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Damg10FCE",
+        "native": false,
+        "original_type": "CharacterAsset.StyleData.FaceInfo[]",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cFacial"
+  },
+  "cff6635": {
+    "crc": "254bdda",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "OffsetXRate",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueCoeffDesc",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OffsetYRate",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueCoeffDesc",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SizeXRate",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueCoeffDesc",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "SizeYRate",
+        "native": false,
+        "original_type": "CharacterAsset.PhysiqueCoeffDesc",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CoeffType",
+        "native": false,
+        "original_type": "CharacterAsset.HitRect16Base.TYPES",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.HitRect16.RectPhysiqueCoeffRateDesc"
+  },
+  "d4fb7b32": {
+    "crc": "45a2df2a",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionBank",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.FaceInfo"
+  },
+  "d5893cd1": {
+    "crc": "b946948a",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Condition",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "CheckType",
+        "native": false,
+        "original_type": "CharacterAsset.EUniqueHitType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PropHolder",
+        "native": false,
+        "original_type": "CharacterAsset.EUniqueHitHolder",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "CheckFlags",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "Datas",
+        "native": false,
+        "original_type": "CharacterAsset.UniqueCollisionKey.Data[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_X",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_Y",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "BoxList",
+        "native": false,
+        "original_type": "System.Int32[]",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.UniqueCollisionKey"
+  },
+  "d63af2ff": {
+    "crc": "7446766e",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionStartFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionEndFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 8,
+        "array": false,
+        "name": "ValidCharaID",
+        "native": false,
+        "original_type": "System.UInt64",
+        "size": 8,
+        "type": "U64"
+      }
+    ],
+    "name": "CharacterAsset.FacialKey"
+  },
+  "d730a959": {
+    "crc": "d9e04313",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionType",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "MotionID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionStartFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "MotionEndFrame",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "InTime",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "OutTime",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OptionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "AttachJoint",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.MotionCameraKey"
+  },
+  "d77ae80": {
+    "crc": "a46c1a6",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Root",
+        "native": false,
+        "original_type": "CharacterAsset.Mission.StageInfo",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.Mission.StageInfoRoot"
+  },
+  "d79b481e": {
+    "crc": "2bdeb974",
+    "fields": [],
+    "name": "CharacterAsset.EmptyKey"
+  },
+  "d9c4c039": {
+    "crc": "dd8aa25a",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "HitMark",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Strength",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Dir",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DirY",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "DirZ",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "HitMarkID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.Params.Effect"
+  },
+  "d9eb3a09": {
+    "crc": "62bc4204",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Ability",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "DisableAction",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cSkill"
+  },
+  "daa3b78e": {
+    "crc": "e8985eea",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "TriggerGroup",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ConditionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_ValidStyle",
+        "native": false,
+        "original_type": "System.UInt32[]",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "NoticeON",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "NoticeOFF",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.TriggerKey"
+  },
+  "dae8a1e0": {
+    "crc": "8c8f8acf",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindAnimation",
+        "native": false,
+        "original_type": "via.AnimationCurve3D",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 16,
+        "array": false,
+        "name": "WindGlobalDirection",
+        "native": false,
+        "original_type": "via.vec3",
+        "size": 16,
+        "type": "Vec3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerCycle",
+        "native": false,
+        "original_type": "via.Range",
+        "size": 8,
+        "type": "Range"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerWidth",
+        "native": false,
+        "original_type": "via.Range",
+        "size": 8,
+        "type": "Range"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPower",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerChainCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerHavokClothCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerHavokClothChainCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerHavokClothFreq",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerVFXCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerSpeedTreeCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerGpuClothCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerShaderCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerCharaShaderCoefficient",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerCharaShaderSpeed",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerChainRandom",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "WindPowerEffectRandom",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      }
+    ],
+    "name": "app.battle.WindKey.GlobalWindSetting"
+  },
+  "dc323345": {
+    "crc": "36eeb1d7",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Height",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Arm",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Leg",
+        "native": false,
+        "original_type": "via.sfix",
+        "size": 4,
+        "type": "Sfix"
+      }
+    ],
+    "name": "CharacterAsset.PhysiqueCoeffDesc"
+  },
+  "ddc871b9": {
+    "crc": "1167e0a3",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Parry",
+        "native": false,
+        "original_type": "CharacterAsset.ParryInfo",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonBehaviors",
+        "native": false,
+        "original_type": "CharacterAsset.Params.BehaviorC[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Behaviors",
+        "native": false,
+        "original_type": "CharacterAsset.Params.BehaviorC[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonGauges",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Gauge[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Gauges",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Gauge[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonGaugeExs",
+        "native": false,
+        "original_type": "CharacterAsset.Params.GaugeEx[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_GaugeExs",
+        "native": false,
+        "original_type": "CharacterAsset.Params.GaugeEx[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonTimers",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Timer[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Timers",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Timer[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonCombos",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Combo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Combos",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Combo[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonBounds",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Bound[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Bounds",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Bound[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonAdvances",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Advance[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Advances",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Advance[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonThrows",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Throw[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Throws",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Throw[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonSounds",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Sound[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Sounds",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Sound[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_CommonEffects",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Effect[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "_Effects",
+        "native": false,
+        "original_type": "CharacterAsset.Params.Effect[]",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.AttackDataBaseInfo"
+  },
+  "e8a20ba5": {
+    "crc": "e10ead7b",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Point",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Count",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "STRUCT_NGPara__LeverCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "STRUCT_NGPara__KeyCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "STRUCT_OKPara__LeverCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "STRUCT_OKPara__KeyCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "STRUCT_XXPara__LeverCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "STRUCT_XXPara__KeyCond",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NGKey",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OKKey",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "XXKey",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.CommandParamST"
+  },
+  "e8b1c854": {
+    "crc": "9ad45547",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionList",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Action",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ActionFrame",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Attr",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Type",
+        "native": false,
+        "original_type": "CharacterAsset.EBranchType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "TriggerID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param00",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param01",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param02",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param03",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param04",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Param05",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "KeyInput",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "ConditionFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "RndRatio",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "RndIndex",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "UParamType",
+        "native": false,
+        "original_type": "CharacterAsset.EUParamType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "UParamCond",
+        "native": false,
+        "original_type": "CharacterAsset.ECompCond",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "UParamValue",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      }
+    ],
+    "name": "CharacterAsset.DynamicTriggerKey"
+  },
+  "e915fa77": {
+    "crc": "20d0ef5a",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Offset",
+        "native": false,
+        "original_type": "via.Sfix3",
+        "size": 12,
+        "type": "Sfix3"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "JointHash",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetType",
+        "native": false,
+        "original_type": "CharacterAsset.ECamTargetType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsLocal",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.CameraOffsetData"
+  },
+  "eab06d4b": {
+    "crc": "d8a2551d",
+    "fields": [
+      {
+        "align": 16,
+        "array": true,
+        "name": "v0",
+        "native": true,
+        "original_type": "",
+        "size": 16,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v1",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v2",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v3",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v4",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v5",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "v6",
+        "native": true,
+        "original_type": "",
+        "size": 4,
+        "type": "Data"
+      }
+    ],
+    "name": "via.AnimationCurve"
+  },
+  "ec950621": {
+    "crc": "a40d6ddc",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "VisualFlag",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      }
+    ],
+    "name": "CharacterAsset.VisualSwitchKey"
+  },
+  "f1a678d6": {
+    "crc": "ae9cfab0",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DamageValue",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DamageValue0",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "RecoverValue",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "RecoverValue0",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "GaugeOwner",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "GaugeTarget",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "FocusOwner",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DriveTargetJ",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DriveTargetP",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PiyoPoint",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsGaugeTargetAuto",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.Params.Gauge"
+  },
+  "f447b58c": {
+    "crc": "6d5b7e6b",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Side",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Double",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "PoseStatus",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "JumpStatus",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "ActionStatus",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "AttackCategory",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "LandingAdjust",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      }
+    ],
+    "name": "CharacterAsset.StatusKey"
+  },
+  "f45d3a48": {
+    "crc": "1edfa75e",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Category",
+        "native": false,
+        "original_type": "CharacterAsset.ShapeBase.ShapeCategory",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NormalMaterialId",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": true,
+        "name": "NormalShapeIdDatas",
+        "native": false,
+        "original_type": "CharacterAsset.NormalShapeIdData[]",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CurveValue",
+        "native": false,
+        "original_type": "via.AnimationCurve",
+        "size": 4,
+        "type": "Object"
+      }
+    ],
+    "name": "CharacterAsset.NormalShapeKey"
+  },
+  "f49f3d84": {
+    "crc": "77d06310",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "IndexID",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Category0",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Category1",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Strength",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Part",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Flip",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Dir",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DestX",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "DestY",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "BoundDestX",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Time",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Variation",
+        "native": false,
+        "original_type": "System.SByte",
+        "size": 1,
+        "type": "S8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Extension0",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "Extension1",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      }
+    ],
+    "name": "CharacterAsset.Params.BehaviorC"
+  },
+  "f720bdd8": {
+    "crc": "f0a7d033",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Condition",
+        "native": false,
+        "original_type": "System.Byte",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "Attribute",
+        "native": false,
+        "original_type": "System.UInt16",
+        "size": 2,
+        "type": "U16"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "BoxNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_X",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      },
+      {
+        "align": 2,
+        "array": false,
+        "name": "STRUCT_RootOffset_Y",
+        "native": false,
+        "original_type": "System.Int16",
+        "size": 2,
+        "type": "S16"
+      }
+    ],
+    "name": "CharacterAsset.PushCollisionKey"
+  },
+  "f8d8c250": {
+    "crc": "ffb9b0cf",
+    "fields": [
+      {
+        "align": 8,
+        "array": true,
+        "name": "SelectTriggers",
+        "native": false,
+        "original_type": "System.UInt64[]",
+        "size": 8,
+        "type": "U64"
+      }
+    ],
+    "name": "CharacterAsset.CommandGroup"
+  },
+  "fc716b3f": {
+    "crc": "bc1059b",
+    "fields": [
+      {
+        "align": 1,
+        "array": false,
+        "name": "Valid",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "InputType",
+        "native": false,
+        "original_type": "CharacterAsset.ETriggerInputType",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Key",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "KeyD",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "KeyI",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Lever",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerLevBut",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Button",
+        "native": false,
+        "original_type": "CharacterAsset.TriggerLevBut",
+        "size": 4,
+        "type": "Object"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "NGKey",
+        "native": false,
+        "original_type": "System.UInt32",
+        "size": 4,
+        "type": "U32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "CommandNo",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.TriggerInput"
+  },
+  "fca32453": {
+    "crc": "11efd85f",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "Style",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "Action",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      }
+    ],
+    "name": "CharacterAsset.StyleData.cAction.Info"
+  },
+  "ffb585ca": {
+    "crc": "ee992a6f",
+    "fields": [
+      {
+        "align": 4,
+        "array": false,
+        "name": "SoundID",
+        "native": false,
+        "original_type": "System.Int32",
+        "size": 4,
+        "type": "S32"
+      },
+      {
+        "align": 4,
+        "array": false,
+        "name": "OverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Single",
+        "size": 4,
+        "type": "F32"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "OnlyOnce",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetData",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundTargetType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "TargetPos",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundTargetType",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "StopMode",
+        "native": false,
+        "original_type": "CharacterAsset.ESoundStopMode",
+        "size": 1,
+        "type": "U8"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "IsOverWriteFadeTime",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      },
+      {
+        "align": 1,
+        "array": false,
+        "name": "InBattle",
+        "native": false,
+        "original_type": "System.Boolean",
+        "size": 1,
+        "type": "Bool"
+      }
+    ],
+    "name": "CharacterAsset.VoiceKey"
+  }
+}
