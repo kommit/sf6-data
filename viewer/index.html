@@ -361,6 +361,7 @@
   .fcell.startup { background: rgba(16, 185, 129, 0.35); }
   .fcell.active-hit { background: rgba(255, 59, 92, 0.85); color: #fff; font-weight: 700; }
   .fcell.recovery { background: rgba(59, 130, 246, 0.35); }
+  .fcell.tail { background: rgba(148, 163, 184, 0.14); color: rgba(148, 163, 184, 0.55); }
   .fcell.invuln::after {
     content: "";
     position: absolute;
@@ -544,9 +545,9 @@
         <button class="btn" id="btnNext">下一帧 ▶</button>
         <div class="frame-readout" id="frameReadout">F 1 <span>/ 1</span></div>
         <select id="speedSelect" title="播放倍速">
-          <option value="1">1.0x (60fps)</option>
+          <option value="1" selected>1.0x (60fps)</option>
           <option value="0.5">0.5x (30fps)</option>
-          <option value="0.25" selected>0.25x (15fps)</option>
+          <option value="0.25">0.25x (15fps)</option>
           <option value="0.1">0.1x (6fps)</option>
         </select>
         <label style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:4px; cursor:pointer;">
@@ -554,6 +555,9 @@
         </label>
         <label style="font-size:12px; color:#38bdf8; font-weight:600; display:flex; align-items:center; gap:4px; cursor:pointer;" title="将 PlaceKey 位移曲线叠加到判定框坐标上">
           <input type="checkbox" id="chkApplyDisp" checked /> 叠加移动
+        </label>
+        <label style="font-size:12px; color:var(--muted); display:flex; align-items:center; gap:4px; cursor:pointer;" title="展开硬直结束后的收手待机过渡动画帧">
+          <input type="checkbox" id="chkShowTail" /> 显示过渡帧
         </label>
         <span id="dispReadout" style="font-family:monospace; font-size:12px; color:#38bdf8;"></span>
         <div style="margin-left:auto; display:flex; gap:10px; font-size:11px; color:var(--muted);">
@@ -638,9 +642,10 @@ const state = {
   frame: 1,
   maxFrame: 1,
   playing: false,
-  speed: 0.25,
+  speed: 1,
   loop: true,
   applyDisp: true,
+  showTail: false,
   lastTs: 0,
   accum: 0,
   // Camera in world coordinates (world unit -> pixels)
@@ -676,6 +681,7 @@ const els = {
   speedSelect: document.getElementById("speedSelect"),
   chkLoop: document.getElementById("chkLoop"),
   chkApplyDisp: document.getElementById("chkApplyDisp"),
+  chkShowTail: document.getElementById("chkShowTail"),
   dispReadout: document.getElementById("dispReadout"),
   dispCard: document.getElementById("dispCard"),
   dispSummary: document.getElementById("dispSummary"),
@@ -819,11 +825,20 @@ function renderMoveList() {
 }
 
 function computeMaxFrame(action) {
-  let mx = action.total_frames || 1;
-  for (const h of action.hitboxes) mx = Math.max(mx, h.end_frame);
-  for (const h of action.hurtboxes) mx = Math.max(mx, h.end_frame);
-  for (const p of action.pushboxes) mx = Math.max(mx, p.end_frame);
-  return Math.max(1, Math.min(mx, 240));
+  let fullMax = action.total_frames || 1;
+  let hitMax = 0;
+  for (const h of action.hitboxes) {
+    fullMax = Math.max(fullMax, h.end_frame);
+    if (h.type !== "ProxGuard") hitMax = Math.max(hitMax, h.end_frame);
+  }
+  for (const h of action.hurtboxes) fullMax = Math.max(fullMax, h.end_frame);
+  for (const p of action.pushboxes) fullMax = Math.max(fullMax, p.end_frame);
+
+  if (!state.showTail && action.total_frames && action.total_frames > 0) {
+    const gameplayMax = Math.max(action.total_frames, hitMax);
+    return Math.max(1, Math.min(gameplayMax, 240));
+  }
+  return Math.max(1, Math.min(fullMax, 240));
 }
 
 function selectAction(action) {
@@ -890,6 +905,7 @@ function buildFrameMeter() {
     const isHit = strikeRanges.some(h => f >= h.start_frame && f <= h.end_frame);
     const isInv = invulnRanges.some(h => f >= h.start_frame && f <= h.end_frame);
     if (isHit) cell.classList.add("active-hit");
+    else if (a.total_frames && f > a.total_frames) cell.classList.add("tail");
     else if (firstActive !== Infinity && f < firstActive) cell.classList.add("startup");
     else if (lastActive !== -1 && f > lastActive) cell.classList.add("recovery");
     if (isInv) cell.classList.add("invuln");
@@ -1215,6 +1231,15 @@ els.btnNext.onclick = () => {
 els.speedSelect.onchange = () => { state.speed = Number(els.speedSelect.value); };
 els.chkLoop.onchange = () => { state.loop = els.chkLoop.checked; };
 els.chkApplyDisp.onchange = () => { state.applyDisp = els.chkApplyDisp.checked; render(); };
+els.chkShowTail.onchange = () => {
+  state.showTail = els.chkShowTail.checked;
+  if (state.action) {
+    state.maxFrame = computeMaxFrame(state.action);
+    if (state.frame > state.maxFrame) state.frame = state.maxFrame;
+    buildFrameMeter();
+    render();
+  }
+};
 els.btnResetView.onclick = () => { state.cam = { x: 40, y: 95, scale: 2.1 }; render(); };
 
 // Pan, zoom, hover
